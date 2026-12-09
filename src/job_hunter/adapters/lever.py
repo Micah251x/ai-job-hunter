@@ -7,14 +7,13 @@ This module only translates. Fetching over HTTP happens elsewhere, so these
 functions can be tested with saved JSON and no network.
 """
 
-import html
 import logging
-import re
 from datetime import datetime, timezone
 from typing import Any
 
 from pydantic import ValidationError
 
+from job_hunter.adapters.html_text import strip_html
 from job_hunter.models.job import Job, JobSource, JobStatus, RemoteStatus
 
 logger = logging.getLogger(__name__)
@@ -30,7 +29,7 @@ WORKPLACE_TYPES: dict[str, RemoteStatus] = {
 def parse_postings(
     postings: list[dict[str, Any]], company: str, seen_at: datetime
 ) -> list[Job]:
-    """Translate a whole API response. One bad posting doesn't sink the rest."""
+    """Translate a whole API response so one bad posting doesn't sink the rest."""
     jobs = []
     for posting in postings:
         try:
@@ -92,7 +91,7 @@ def _description(posting: dict[str, Any]) -> str:
             pieces.append(heading)
 
         if content:
-            pieces.append(_strip_html(content))
+            pieces.append(strip_html(content))
 
     additional_plain = posting.get("additionalPlain")
 
@@ -100,14 +99,6 @@ def _description(posting: dict[str, Any]) -> str:
         pieces.append(additional_plain)
 
     return "\n\n".join(pieces)
-
-
-def _strip_html(text: str) -> str:
-    text = text.replace("</li>", "\n")
-    text = re.sub(r"<[^>]+>", "", text)
-    text = html.unescape(text)
-
-    return text.strip()
 
 
 def _salary(posting: dict[str, Any]) -> tuple[int | None, int | None, str | None]:
