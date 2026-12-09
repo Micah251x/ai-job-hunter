@@ -8,11 +8,11 @@ from job_hunter.adapters.lever import (
     _location,
     _posted_at,
     _salary,
-    _strip_html,
     parse_posting,
     parse_postings,
 )
 from job_hunter.models.job import JobSource, JobStatus, RemoteStatus
+from job_hunter.adapters.html_text import strip_html
 
 FIXTURE = Path(__file__).parent / "fixtures" / "lever_spotify.json"
 SEEN_AT = datetime(2026, 11, 1, tzinfo=timezone.utc)
@@ -115,7 +115,7 @@ def test_location_fallbacks(posting, expected):
 
 
 def test_strip_html():
-    assert _strip_html("<li>Python &amp; SQL</li><li>AWS</li>") == "Python & SQL\nAWS"
+    assert strip_html("<li>Python &amp; SQL</li><li>AWS</li>") == "Python & SQL\nAWS"
 
 
 @pytest.mark.parametrize(

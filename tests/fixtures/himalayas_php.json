@@ -1,0 +1,1114 @@
+{
+    "comments": "Search results come 20 to a page. Pass ?page=2, ?page=3 and so on for more; there is no cursor on search. Cursor pagination (nextCursor) is only on /jobs/api, the browse feed. 13/03/2026: The API has been updated to include the companySlug field in the response.",
+    "updatedAt": 1794848906,
+    "offset": 0,
+    "limit": 20,
+    "totalCount": 613,
+    "jobs": [
+        {
+            "title": "Senior Software Engineer",
+            "excerpt": "We are an AI-first company building innovative agentic frameworks, the systems that let LLM-driven agents research, plan, and act reliably in production.",
+            "companyName": "Alien Intellect",
+            "companySlug": "alien-intellect",
+            "companyLogo": "https://cdn-images.himalayas.app/mbvefydaivkhdqjf6l6s6hgqm8rt",
+            "employmentType": "Full Time",
+            "minSalary": 2000,
+            "maxSalary": 3000,
+            "salaryPeriod": "monthly",
+            "seniority": [
+                "Senior",
+                "Manager"
+            ],
+            "currency": "USD",
+            "locationRestrictions": [],
+            "timezoneRestrictions": [
+                3.5
+            ],
+            "categories": [
+                "Senior-Software-Developer",
+                "Senior-Software-Engineer-Jobs",
+                "Senior-Engineer",
+                "Software-Engineer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<p>We are an <span><strong>AI-first</strong></span> company building innovative agentic frameworks, the systems that let LLM-driven agents research, plan, and act reliably in production. That means orchestrating multi-step workflows with retries, skips, and parallel execution; keeping long-running work persistent and observable; and serving per-tenant retrieval at scale. This isn't about wrapping an LLM in an API call, it's the hard backend engineering that makes agents dependable.</p><p>Our stack is <span><strong>Python</strong></span> (<span><strong>FastAPI</strong></span>) on <span><strong>AWS</strong></span>, with Terraform. We hire on engineering depth and judgment, not on a keyword count, and we work in whichever language you're strongest in during the interview (more below). As a Senior Engineer, you will own backend services and the orchestration layer on top of them, from design through deployment, operation, and the on-call that follows.</p><p>Our team is based in <span><strong>Tehran</strong></span> and pays <span><strong>salaries</strong></span> monthly in <span><strong>USD</strong></span>.</p><p><span><strong>What You Will Do:</strong></span></p><ul class=\"list-disc list-outside leading-3 -mt-2\">\n<li class=\"leading-normal -mb-2\"><p><span><strong>Design, build, and own backend services</strong></span> and the agent-orchestration layer end to end.</p></li>\n<li class=\"leading-normal -mb-2\"><p><span><strong>Build resilient systems</strong></span> that stay correct under load and degrade gracefully when a model, tool, or dependency fails.</p></li>\n<li class=\"leading-normal -mb-2\"><p><span><strong>Ensure operational excellence</strong></span> by making long-running, multi-step work observable and debuggable in production.</p></li>\n<li class=\"leading-normal -mb-2\"><p><span><strong>Shape technical direction </strong></span>through rigorous code reviews, mentorship, and pushing back on specifications when they misalign with engineering reality.</p></li>\n<li class=\"leading-normal -mb-2\"><p><span><strong>Drive the full software development lifecycle</strong></span>, translating ambiguous requirements into durable architectures and actionable technical plans.</p></li>\n</ul><p><span><strong>What We Are Looking For:</strong></span></p><ul class=\"list-disc list-outside leading-3 -mt-2\">\n<li class=\"leading-normal -mb-2\"><p><span><strong>5+ years</strong></span> <span><strong>building and operating production backend systems</strong></span>, with deep ownership of at least one non-trivial service you can talk through end to end.</p></li>\n<li class=\"leading-normal -mb-2\"><p><span><strong>Deep fluency in your primary backend language</strong></span>, and the ability to pick up a new one fast. We work in <span><strong>Python</strong></span>; if it is not your daily language today, we expect you to ramp quickly.</p></li>\n<li class=\"leading-normal -mb-2\"><p><span><strong>Strong systems fundamentals</strong></span> \u2014 concurrency, data modeling, and failure modes \u2014 and the judgment to choose the right abstraction rather than the cleverest one.</p></li>\n<li class=\"leading-normal -mb-2\"><p><span><strong>Sound reasoning under ambiguity</strong></span>: you ask the clarifying question first, make the trade-offs explicit, and adapt when the constraints change.</p></li>\n<li class=\"leading-normal -mb-2\"><p><span><strong>Solid grasp of infrastructure and operations</strong></span>, including message brokers (Kafka, RabbitMQ), SQL and NoSQL stores, and running services in containers with an orchestrator (Kubernetes, ECS, Nomad, or similar).</p></li>\n<li class=\"leading-normal -mb-2\"><p><span><strong>Professional written English</strong></span>, enabling you to write crisp design documents and align stakeholders on complex technical trade-offs.</p></li>\n</ul><p><span><strong>Even Better:</strong></span></p><ul class=\"list-disc list-outside leading-3 -mt-2\">\n<li class=\"leading-normal -mb-2\"><p>AWS (especially ECS) and Terraform, or comparable cloud and Infrastructure-as-Code experience.</p></li>\n<li class=\"leading-normal -mb-2\"><p>Hands-on work with LLM, agentic, or RAG systems (LangChain, CrewAI, OpenAI/Anthropic SDKs, Hugging Face) and a real grasp of how non-deterministic agent steps differ from ordinary functions.</p></li>\n<li class=\"leading-normal -mb-2\"><p>A recognized-bar engineering background, owned open-source work, or another verifiable standout signal.</p></li>\n</ul><p><span><strong>How We Hire:</strong></span></p><p>We use a deliberate, transparent two-stage process designed to see how you think and build:</p><ul class=\"list-disc list-outside leading-3 -mt-2\">\n<li class=\"leading-normal -mb-2\"><p>1. <span><strong>A 120-minute conversation</strong></span> focusing on your background and a collaborative system-design exercise and cultural fit..</p></li>\n<li class=\"leading-normal -mb-2\"><p>2. <span><strong>A 120-minute live technical session </strong></span>involving code review, live coding, and a self-review.</p></li>\n</ul><p>You may complete the technical session in your strongest language (Python, Go, Java, Kotlin, PHP, or TypeScript/Node.js). Web search is encouraged; AI assistants are not used. We want to see your fundamental engineering judgment.</p><p><span><strong>What We Offer:</strong></span></p><ul class=\"list-disc list-outside leading-3 -mt-2\">\n<li class=\"leading-normal -mb-2\"><p><span><strong>Competitive USD-based salary and a comprehensive benefits package.</strong></span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span><strong>Hybrid work flexibility </strong></span>with hours that support deep work.</p></li>\n<li class=\"leading-normal -mb-2\"><p>The opportunity to <span><strong>work at the frontier of agentic AI</strong></span>, tackling hard problems with high ownership.</p></li>\n<li class=\"leading-normal -mb-2\"><p><span><strong>A highly educated, agile senior team</strong></span> that values pragmatism, learning, and continuous improvement.</p></li>\n</ul><p>If you would rather be judged on how you think than on a buzzword list, we would like to talk!</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1793013430,
+            "expiryDate": 1795605430,
+            "applicationLink": "https://himalayas.app/companies/alien-intellect/jobs/senior-software-engineer-8699633569?utm_source=api",
+            "guid": "https://himalayas.app/companies/alien-intellect/jobs/senior-software-engineer-8699633569"
+        },
+        {
+            "title": "Web Developer: WordPress & HubSpot (U.S. Based, Remote Contractor)",
+            "excerpt": "SimpleTiger is hiring a part-time contract web developer to build, improve, and troubleshoot client websites in WordPress and HubSpot, with the potential to grow into a larger role.",
+            "companyName": "SimpleTiger",
+            "companySlug": "simpletiger",
+            "companyLogo": "https://cdn-images.himalayas.app/s07qsxsx3u5u1veczib7itp6q9ef",
+            "employmentType": "Contractor",
+            "minSalary": 20,
+            "maxSalary": 30,
+            "salaryPeriod": "hourly",
+            "seniority": [
+                "Mid-level"
+            ],
+            "currency": "USD",
+            "locationRestrictions": [],
+            "timezoneRestrictions": [
+                -11,
+                -10,
+                -9.5,
+                -9,
+                -8,
+                -7,
+                -6,
+                -5,
+                -4,
+                -3.5,
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3,
+                3.5,
+                4,
+                4.5,
+                5,
+                5.5,
+                5.75,
+                6,
+                6.5,
+                7,
+                8,
+                8.75,
+                9,
+                9.5,
+                10,
+                10.5,
+                11,
+                12,
+                12.75,
+                13,
+                14
+            ],
+            "categories": [
+                "Remote-WordPress-Developer",
+                "Remote-Web-Developer",
+                "WordPress-Developer",
+                "Freelance-WordPress-Developer",
+                "Remote-Mid-Level-Web-Developer",
+                "Contract-Web-Developer",
+                "HubSpot-Developer",
+                "freelance-web-developer",
+                "WordPress-Marketing-Developer",
+                "Web-Developer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<p><span>SimpleTiger is hiring a </span><strong>part-time contract web developer</strong><span> to build, improve, and troubleshoot client websites in WordPress and HubSpot, with the potential to grow into a larger role.</span></p><p><span>We\u2019re a B2B SaaS marketing agency helping software companies grow through SEO, content marketing, paid media, and answer engine optimization (AEO). Our clients\u2019 websites are where much of that work comes to life, and we\u2019re looking for a developer who can turn ideas into clean, functional pages quickly.</span></p><p><span>As part of our delivery team, you\u2019ll work primarily on client websites, translating designs, campaign concepts, and SEO recommendations into effective web experiences. From building new pages to fixing issues on existing sites, you\u2019ll help turn our marketing strategy into work that\u2019s ready to launch.</span></p><h2><strong>Key responsibilities</strong></h2><ul class=\"list-disc list-outside leading-3 -mt-2\">\n<li class=\"leading-normal -mb-2\"><p><span>Build, update, or troubleshoot client websites in WordPress and HubSpot CMS</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Make technical fixes and improvements to live client sites, with clear details on what was tested, implemented, and performance comparisons using tools like Screaming Frog, pagespeed insights, and Lighthouse</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Build and connect forms, lead routing, and simple automations between a site and the client\u2019s marketing tools</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Set up and check tracking, like GA4, Google Tag Manager, and HubSpot tracking in Tandem with the SEO Manager</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Keep sites fast, accessible, and friendly to SEO (page speed, Core Web Vitals, clean markup, image optimizations, cache lifetime improvements, and so on)</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Write clear and timely notes on what you are actively working on, and any updates pushed live so our team and the client can follow along</span></p></li>\n</ul><h2><strong>Qualifications and skills</strong></h2><ul class=\"list-disc list-outside leading-3 -mt-2\"><li class=\"leading-normal -mb-2\"><p><span>You\u2019re a hands-on developer who can build from scratch, troubleshoot existing sites, and make improvements without disrupting what\u2019s already working.</span></p></li></ul><h2><span><strong>Required skills</strong></span></h2><ul class=\"list-disc list-outside leading-3 -mt-2\">\n<li class=\"leading-normal -mb-2\"><p><span>WordPress development: Strong experience with custom themes, child themes, blocks, page builders, and Advanced Custom Fields (ACF). You can build a page from the ground up\u2014not just edit an existing one.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>HubSpot CMS development: Strong experience with HubL templates, modules, and themes, including building and troubleshooting pages, forms, and email templates.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Front-end development: Solid HTML, CSS, and JavaScript skills, with the ability to navigate existing code and understand how changes affect the live site.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>APIs and integrations: Experience working with the HubSpot or WordPress REST APIs, plus CRMs and marketing tools such as Salesforce, Zapier, n8n, Airtable, and Slack.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Technical audits and fixes: Experience using Screaming Frog to audit WordPress and HubSpot sites, interpret findings, and resolve technical issues.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Code review and cleanup: Comfort working within WordPress and HubSpot codebases to identify legacy or unused JavaScript and CSS, determine what\u2019s still needed, and safely remove what isn\u2019t.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Async communication: Clear, timely written communication, especially through Slack.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Independent work: Strong time management and the ability to meet deadlines, flag blockers early, and keep projects moving without close supervision.</span></p></li>\n</ul><h2><span><strong>Nice-to-have skills</strong></span></h2><ul class=\"list-disc list-outside leading-3 -mt-2\">\n<li class=\"leading-normal -mb-2\"><p><span>Webflow development and auditing experience, including building a clean CMS structure.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>PHP development experience.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Previous work at a marketing agency or with B2B SaaS clients.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Familiarity with SEO and conversion best practices.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Experience with Git and version control.</span></p></li>\n</ul><h2><strong>What success looks like</strong></h2><p><span>Success means delivering clean, reliable development work that helps our team turn marketing plans into live client experiences.</span></p><ul class=\"list-disc list-outside leading-3 -mt-2\">\n<li class=\"leading-normal -mb-2\"><p><span>Designs, campaign concepts, and SEO requests become functional pages in WordPress and HubSpot.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Technical audit findings lead to practical fixes, with changes tested to avoid breaking existing functionality.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Legacy and unused code is cleaned up thoughtfully, while essential code and front-end behavior remain intact.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Forms, templates, and integrations work as intended and support the client\u2019s marketing workflows.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Projects stay on track because you manage your workload, meet agreed deadlines, and raise questions or blockers early.</span></p></li>\n<li class=\"leading-normal -mb-2\"><p><span>Teammates have clear visibility into progress through timely updates and straightforward communication in Slack.</span></p></li>\n</ul><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1793238550,
+            "expiryDate": 1795799025,
+            "applicationLink": "https://himalayas.app/companies/simpletiger/jobs/web-developer-wordpress-hubspot-u-s-based-remote-contractor?utm_source=api",
+            "guid": "https://himalayas.app/companies/simpletiger/jobs/web-developer-wordpress-hubspot-u-s-based-remote-contractor"
+        },
+        {
+            "title": "Senior React Full-stack Developer",
+            "excerpt": "helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest.",
+            "companyName": "lemon.io",
+            "companySlug": "lemon-io",
+            "companyLogo": "https://cdn-images.himalayas.app/7q73pk07sy2xiwd47drvhwevk93r",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Senior"
+            ],
+            "currency": "USD",
+            "locationRestrictions": [
+                "Albania",
+                "Andorra",
+                "Argentina",
+                "Australia",
+                "Austria",
+                "Belgium",
+                "Belize",
+                "Bolivia",
+                "Bosnia and Herzegovina",
+                "Brazil",
+                "Bulgaria",
+                "Canada",
+                "Chile",
+                "Colombia",
+                "Costa Rica",
+                "Croatia",
+                "Cyprus",
+                "Czechia",
+                "Denmark",
+                "Dominican Republic",
+                "Ecuador",
+                "El Salvador",
+                "Estonia",
+                "Finland",
+                "France",
+                "Germany",
+                "Greece",
+                "Guatemala",
+                "Haiti",
+                "Honduras",
+                "Iceland",
+                "Indonesia",
+                "Ireland",
+                "Israel",
+                "Italy",
+                "Jamaica",
+                "Japan",
+                "Latvia",
+                "Lithuania",
+                "Luxembourg",
+                "Malaysia",
+                "Malta",
+                "Mexico",
+                "Moldova",
+                "Montenegro",
+                "Morocco",
+                "Netherlands",
+                "New Zealand",
+                "North Macedonia",
+                "Norway",
+                "Panama",
+                "Papua New Guinea",
+                "Paraguay",
+                "Peru",
+                "Philippines",
+                "Poland",
+                "Portugal",
+                "Puerto Rico",
+                "Romania",
+                "Saudi Arabia",
+                "Singapore",
+                "Slovakia",
+                "Slovenia",
+                "South Africa",
+                "South Korea",
+                "Spain",
+                "Sweden",
+                "Switzerland",
+                "Thailand",
+                "Turkey",
+                "Ukraine",
+                "United Arab Emirates",
+                "United Kingdom",
+                "United States",
+                "Uruguay",
+                "Vietnam"
+            ],
+            "timezoneRestrictions": [
+                -11,
+                -10,
+                -9.5,
+                -9,
+                -8,
+                -7,
+                -6,
+                -5,
+                -4,
+                -3.5,
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3,
+                3.5,
+                4,
+                4.5,
+                5,
+                5.5,
+                5.75,
+                6,
+                6.5,
+                7,
+                8,
+                8.75,
+                9,
+                9.5,
+                10,
+                10.5,
+                11,
+                12,
+                12.75,
+                13,
+                14
+            ],
+            "categories": [
+                "Senior-Full-Stack-Developer-(React-Node.Js)",
+                "Senior-React-Developer",
+                "Senior-Full-Stack-Engineer-(React-Node.Js)",
+                "Senior-ReactJS-Developer",
+                "Senior-Full-Stack-Development",
+                "Senior-Fullstack-Developer"
+            ],
+            "parentCategories": [],
+            "description": "<p> helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We\u2019ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.</p><p>New roles for Senior React Full-stack Engineers come in all the time, and several are open right now.</p><p><strong>Two ways to work with clients</strong></p><ul class=\"list-disc list-outside leading-3 -mt-2\">\n<li class=\"leading-normal -mb-2\"><p><strong>Contract:</strong> most roles are contract-based. You join the client\u2019s team and work as part of it.</p></li>\n<li class=\"leading-normal -mb-2\"><p><strong>Direct hire:</strong> some clients hire engineers full-time, and we support you through the process.</p></li>\n</ul><p>Because companies trust our vetting, applying through  is often a shortcut. You get to the client faster than going through their full hiring process on your own.</p><p><strong>What you get</strong></p><ul class=\"list-disc list-outside leading-3 -mt-2\">\n<li class=\"leading-normal -mb-2\"><p>Competitive rate, based on your seniority and skills</p></li>\n<li class=\"leading-normal -mb-2\"><p>We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences.</p></li>\n<li class=\"leading-normal -mb-2\"><p>Flexible schedule. Work async or with a small overlap with the team\u2019s hours.</p></li>\n<li class=\"leading-normal -mb-2\"><p>No micromanagement, no screen trackers</p></li>\n<li class=\"leading-normal -mb-2\"><p>Direct work with clients, most of them with technical backgrounds</p></li>\n<li class=\"leading-normal -mb-2\"><p>Ongoing support from your application through every project, plus a community of engineers from 75+ countries</p></li>\n</ul><p><strong>Who we\u2019re looking for</strong></p><h3><strong>Senior React &amp; Python Developers:</strong></h3><ul class=\"list-disc list-outside leading-3 -mt-2\"><li class=\"leading-normal -mb-2\"><p>4+ years of software development experience.</p></li></ul><p>Commercial experience:</p><ul class=\"list-disc list-outside leading-3 -mt-2\">\n<li class=\"leading-normal -mb-2\">\n<p>React.js 3+ years &amp; Python 3+ years</p>\n<p>OR<br>React.js 2+ years &amp; Python 5+ years<br>OR<br>React.js 5+ years &amp; Python 2+ years</p>\n</li>\n<li class=\"leading-normal -mb-2\"><p>Experience with AWS, GCP, or Azure is required.</p></li>\n</ul><h3><strong>Senior Node &amp; React Developers:</strong></h3><ul class=\"list-disc list-outside leading-3 -mt-2\"><li class=\"leading-normal -mb-2\"><p>5+ years of software development experience</p></li></ul><p><strong>Commercial experience:</strong></p><ul class=\"list-disc list-outside leading-3 -mt-2\">\n<li class=\"leading-normal -mb-2\"><p>React.js: 3+ years, Node.js: 5+ years, and Next.js: 2+ years<br><strong>OR</strong><br>React.js: 5+ years, Node.js: 3+ years, and Next.js: 2+ years</p></li>\n<li class=\"leading-normal -mb-2\"><p>Expertise in TypeScript, AWS and AI-assisted coding is a must.</p></li>\n</ul><p><strong>How it works</strong></p><ol class=\"list-decimal list-outside leading-3 -mt-2\">\n<li class=\"leading-normal -mb-2\"><p>Apply and complete your profile</p></li>\n<li class=\"leading-normal -mb-2\"><p>Verify your role</p></li>\n<li class=\"leading-normal -mb-2\"><p>Once approved, we match you with a project. Typical time to first project: 3 weeks</p></li>\n</ol><p>Ready? Apply and join the  community.</p><p><strong>NOT YOUR TECH STACK?</strong></p><p>We're placing Senior Developers (4+ yrs commercial experience) across AI Agent Architecture, AI Automation Architecture, AI Engineering, Site Reliability Engineering, Platform Engineering, Enterprise Software Engineering, Magento &amp; PHP, React &amp; Golang, Golang, React &amp; Java, React &amp; Ruby, Ruby, PHP &amp; Vue, Vue &amp; Node.js, React &amp; .NET, Android &amp; iOS, iOS &amp; Swift, Flutter &amp; Firebase, Solutions Engineer, Blockchain (Ethereum/Ethers.js/Wagmi/Viem/Solana), Angular &amp; Node.js, Vue &amp; .NET, Python &amp; Vue, DevOps, MLOps, Data Science, Angular &amp; PHP, Angular &amp; .NET, Symfony &amp; React, Symfony &amp; Vue, Symfony &amp; Angular, Python, Symfony &amp; JavaScript &amp; Next.js &amp; TypeScript, Data Analysis, React &amp; PHP, Data Engineering, Project Management, Product Management, QA Automation, QA Manual, Embedded Software Engineering, React Native &amp; Node, React Native &amp; React, React Native &amp; Ruby, React Native &amp; Python, WordPress, Android, Angular, Python &amp; Node, Node &amp; TypeScript, Java &amp; Spring, Svelte &amp; Python, Svelte &amp; Node.js, Svelte &amp; TypeScript, Rust, Shopify &amp; JavaScript, Vue &amp; Nuxt, PHP &amp; Laravel, UI/UX Design, Animation, Graphic Design, React &amp; Node &amp; React Native, .NET &amp; C#, Electron, Scala, C++, Unreal Engine &amp; C++, Python &amp; LLM, Unity, or Machine Learning Engineering and more. Reach out and we'll match you.</p><p>We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire.</p><p>We work with developers from 75+ countries across Europe, Latin America, North America (the U.S. and Canada), selected countries in Asia (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, UAE, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (including Morocco and South Africa).</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1794317072,
+            "expiryDate": 1796908875,
+            "applicationLink": "https://himalayas.app/companies/lemon-io/jobs/senior-react-full-stack-developer?utm_source=api",
+            "guid": "https://himalayas.app/companies/lemon-io/jobs/senior-react-full-stack-developer"
+        },
+        {
+            "title": "Senior PHP Developer",
+            "excerpt": "Our client is a stable IT service and product development company, serving reputable clients across Europe and developing innovative projects on the long-term run.",
+            "companyName": "IESF AG",
+            "companySlug": "iesf-ag",
+            "companyLogo": "",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Senior"
+            ],
+            "currency": null,
+            "locationRestrictions": [
+                "Bulgaria"
+            ],
+            "timezoneRestrictions": [
+                2
+            ],
+            "categories": [
+                "PHP-Development",
+                "Backend-Development",
+                "Software-Development",
+                "API-Development",
+                "Symfony",
+                "Senior-PHP-Developer",
+                "Senior-PHP-Development",
+                "Senior-PHP-Engineer",
+                "Senior-Full-Stack-PHP-Developer",
+                "Senior-PHP-Tech-Lead",
+                "Senior-PHP-Architect",
+                "Lead-PHP-Developer",
+                "PHP-Developer",
+                "Lead-PHP-Engineer",
+                "Senior-Laravel-Developer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<p>Our client is a stable IT service and product development company, serving reputable clients across Europe and developing innovative projects on the long-term run.</p><p>As the team is growing, we are looking for an experienced <strong>Senior PHP Developer</strong> (fully remote role).</p><h3>Tasks</h3><h3>About the Role:</h3><p>You will be responsible for maintaining a legacy API built with CakePHP 2 and developing new microservices using API Platform and Symfony. </p><h3>You will:</h3><p>\u2022 Maintain and enhance legacy APIs built with CakePHP 2.</p><p>\u2022 Design and develop new microservices using API Platform and Symfony.</p><p>\u2022 Write and maintain unit and Behat tests to ensure code quality.</p><p>\u2022 Collaborate with team members in an agile SCRUM environment.</p><p>\u2022 Deploy and monitor applications using Docker and Google Cloud Platform (GCP).</p><p>\u2022 Work with PostgreSQL databases and Pub/Sub messaging services.</p><h3>Requirements</h3><h3>Your Profile:</h3><p>The ideal candidate has strong backend experience, works well in an agile SCRUM environment, and is comfortable with modern development tools and cloud infrastructure.</p><h3>Requirements:</h3><ul>\n<li>At least 4 years of professional experience as PHP Developer</li>\n<li>Strong experience with PHP 8.3 and modern PHP frameworks (Symfony, API Platform).</li>\n<li>Experience maintaining legacy codebases (CakePHP 2 preferred).</li>\n<li>Familiarity with Docker, GCP, and microservice architecture.</li>\n<li>Proficient with PostgreSQL and Pub/Sub.</li>\n<li>Experience writing unit tests and Behat tests.</li>\n<li>Good understanding of agile/SCRUM development practices.</li>\n</ul><h3>Benefits</h3><h3>The Company Offers:</h3><ul>\n<li><strong>Fully remote position</strong></li>\n<li><strong>Flexibility</strong></li>\n<li><strong>Friendly environment</strong></li>\n<li><strong>Full social perks package</strong></li>\n</ul><h3>The Interview Process:</h3><p><strong>Direct communication with the CEO / CTO, fast paced process and a feedback within 1-2 days.</strong></p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1792737142,
+            "expiryDate": 1797921142,
+            "applicationLink": "https://himalayas.app/companies/iesf-ag/jobs/senior-php-developer?utm_source=api",
+            "guid": "https://himalayas.app/companies/iesf-ag/jobs/senior-php-developer"
+        },
+        {
+            "title": "Senior PHP Developer",
+            "excerpt": "This is a remote position. International company ALTTRIX is a fin-tech developer and liquidity provider for brokerage companies, banks and investment funds.",
+            "companyName": "ALTTRIX CLOUD",
+            "companySlug": "alttrix-cloud",
+            "companyLogo": "",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Senior"
+            ],
+            "currency": null,
+            "locationRestrictions": [
+                "United States"
+            ],
+            "timezoneRestrictions": [
+                -10,
+                -9,
+                -8,
+                -7,
+                -6,
+                -5,
+                14
+            ],
+            "categories": [
+                "PHP-Development",
+                "Backend-Development",
+                "Web-Development",
+                "Software-Engineer",
+                "Senior-PHP-Developer",
+                "Senior-PHP-Development",
+                "Senior-PHP-Engineer",
+                "Senior-Full-Stack-PHP-Developer",
+                "Senior-PHP-Tech-Lead",
+                "Senior-PHP-Architect"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<h3>This is a remote position.</h3><div>International company ALTTRIX is a fin-tech developer and liquidity provider for brokerage companies, banks and investment funds. We are not engaged in brokerage activities, but offer turnkey solutions for other companies around the world. Having occupied its niche in the market since 2009, the company has successfully taken a leading position in its field of activity, and therefore it is constantly growing and expanding.\u200b<br><h3>Requirements</h3>\n<ul>\n<li>Team development experience</li>\n<li>Excellent knowledge of PHP (we are using PHP 8)</li>\n<li>Significant experience with Laravel or Symfony, understanding of the basic principles and approaches (we are using Laravel 8)</li>\n<li>Knowledge of PSR standards, understanding of OOP</li>\n<li>Understanding of the principles of SOLID, DRY, KISS, YAGNI and the ability to notice their violations in practice</li>\n<li>Knowledge of popular patterns, anti-patterns, algorithms and understanding when to use them</li>\n<li>Experience in integrating external services</li>\n<li>Understanding how HTTP works</li>\n<li>Experience with PostgreSQL or MySQL DBMS, understanding how joins, indexes and keys work</li>\n<li>Understanding the need to write unit and integration tests (we use PHPUnit)</li>\n<li>Sympathy for * nix / Linux and confident command line work.</li>\n</ul>\n<h3>It will be a plus if you:</h3>\n<ul>\n<li>Experienced in creating composer packages</li>\n<li>Have experience working with non-relational DBMS</li>\n<li>Have experience in development on other programming languages and / or web frameworks, know their strengths and weaknesses</li>\n<li>Experience with Docker, GitLab, Gitlab-CI</li>\n<li>Know English - it will make it easier to read documentation, articles, etc .</li>\n<li>Ready to learn and share knowledge with other team members</li>\n<li>Provide a link to Github with code examples.</li>\n</ul>\n<br><h3>Benefits</h3>\n<ul>\n<li>Attractive Competitive Salary and bonuses. Compensation will be determined based on education and experience.</li>\n<li>Full medical and dental benefits coverage</li>\n<li>401k Contribution</li>\n<li>Paid Vacations</li>\n<li>Work from home for the year 2022</li>\n</ul>\n<br>\n</div><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1792265299,
+            "expiryDate": 1797449299,
+            "applicationLink": "https://himalayas.app/companies/alttrix-cloud/jobs/senior-php-developer?utm_source=api",
+            "guid": "https://himalayas.app/companies/alttrix-cloud/jobs/senior-php-developer"
+        },
+        {
+            "title": "Native PHP Developer",
+            "excerpt": "Job DescriptionLocation: Fully remote, from Vietnam Start date: ASAP Languages: Fluent English is mandatory Industry: Mobile Payment / Digital Monetization / Carrier Billing (Telecom & Fintech) Pragmatike is recruiting on behalf of a global leader in mobile payment and digital content monetization.",
+            "companyName": "Pragmatike",
+            "companySlug": "pragmatike",
+            "companyLogo": "https://cdn-images.himalayas.app/kam6gol406ww2gxmhuf996jh6uzq",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Mid-level"
+            ],
+            "currency": null,
+            "locationRestrictions": [
+                "Vietnam"
+            ],
+            "timezoneRestrictions": [
+                7
+            ],
+            "categories": [
+                "PHP-Developer",
+                "Backend-Engineer",
+                "Software-Developer",
+                "Web-Developer",
+                "Software-Engineer",
+                "Native-PHP-Developer",
+                "Remote-PHP-Developer",
+                "PHP-Software-Engineer",
+                "PHP-Engineer",
+                "PHP-Symfony-Developer",
+                "Developer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<h3>Job Description</h3><p><strong>Location:</strong> Fully remote, from Vietnam<br><strong>Start date:</strong> ASAP<br><strong>Languages:</strong> Fluent English is mandatory<br><strong>Industry:</strong> Mobile Payment / Digital Monetization / Carrier Billing (Telecom &amp; Fintech)</p><p><a href=\"https://himalayas.app/companies/pragmatike\">Pragmatike</a> is recruiting on behalf of a global leader in mobile payment and digital content monetization. Operating across 60+ countries, our client connects telecom operators, merchants, content providers, media companies and brands, powering billing capabilities (Direct Carrier Billing, Mobile Money, Local Payment Methods), content distribution, interactivity programs and multi-channel activations. Their platforms process high-volume transactions and seamless user journeys at scale.</p><h3>Professional Background:</h3><p>We're looking for a <strong>Native PHP Developer</strong> with <strong>5 to 10 years of experience</strong> building and maintaining high-throughput, production-grade backend systems. You should have strong command of core (vanilla) PHP, not just framework-driven development, and direct experience with transaction-heavy, mission-critical applications. Experience in payments, billing, telecom, or any high-availability transactional environment is a strong plus. Autonomy, rigor, and problem-solving are essential, as is comfort working independently in a distributed, cross-timezone team.</p><h3>Your Responsibilities:</h3><ul>\n<li>Design, develop and maintain robust backend services in <strong>native PHP (7/8)</strong>, with clean, testable and well-documented code.</li>\n<li>Build and optimize <strong>high-volume transaction and billing workflows</strong>, ensuring reliability, idempotency and data integrity at scale.</li>\n<li>Develop and maintain <strong>REST/SOAP APIs</strong> for operator, merchant and third-party integrations.</li>\n<li>Work with <strong>relational databases</strong> (MySQL/MariaDB/PostgreSQL): schema design, query optimization, indexing and performance tuning.</li>\n<li>Integrate with external systems and gateways (payment, messaging/SMS, USSD, carrier connections, monitoring, billing).</li>\n<li>Implement <strong>asynchronous processing</strong> using message queues (RabbitMQ, Kafka) and caching layers (Redis/Memcached).</li>\n<li>Ensure application <strong>security, resilience and observability</strong> (logging, metrics, alerting) in a high-availability context.</li>\n<li>Contribute to <strong>CI/CD pipelines</strong>, code reviews, and Git-based workflows.</li>\n<li>Collaborate with product, ops and QA teams to ship, monitor and continuously improve services in production.</li>\n</ul><h3>What You Bring:</h3><ul>\n<li>Expert-level <strong>native/core PHP</strong> (7/8), solid OOP, design patterns, and clean architecture.</li>\n<li>Proven experience with <strong>high-throughput, transactional backend systems</strong> (mandatory).</li>\n<li>Strong <strong>SQL</strong> skills (MySQL/MariaDB/PostgreSQL): modeling, optimization, debugging.</li>\n<li>Solid experience designing and consuming <strong>REST/SOAP APIs</strong>.</li>\n<li>Comfort with <strong>Linux</strong> environments, <strong>Git</strong> and <strong>CI/CD</strong> workflows.</li>\n<li>Familiarity with <strong>message queues</strong> (RabbitMQ/Kafka), <strong>caching</strong> (Redis), and asynchronous processing.</li>\n<li>Good understanding of application <strong>security</strong> and data integrity in sensitive/financial contexts.</li>\n<li>Fluent English and the ability to work autonomously across timezones.</li>\n</ul><h3>Nice To Have:</h3><ul>\n<li>Exposure to <strong>payment, billing, or telecom</strong> platforms (DCB, Premium SMS, USSD, Mobile Money, LPM).</li>\n<li>Experience with a modern PHP framework (Symfony, Laravel) alongside native PHP.</li>\n<li>\n<strong>Docker / containerization</strong> and basic CI/CD tooling.</li>\n<li>Familiarity with monitoring/logging stacks (Prometheus, Grafana, ELK/Graylog).</li>\n<li>Awareness of <strong>PCI-DSS</strong> or other security/compliance standards.</li>\n</ul><h3>Why Join Us:</h3><p>Our client is a well-established, international player shaping the future of mobile payments and digital monetization, connecting operators, merchants and brands across dozens of markets. You'll work on platforms that process transactions at real scale, in a dynamic and fast-paced environment that values autonomy, ownership and technical excellence, where your contributions directly impact revenue-critical systems used worldwide.</p><p><a href=\"https://himalayas.app/companies/pragmatike\">Pragmatike</a> is dedicated to a fair, transparent, and inclusive recruitment process. We ensure that no applicant is discriminated against based on age, disability, gender, gender identity or expression, marital or civil partner status, pregnancy or maternity, race, religion or belief, sex, or sexual orientation. In accordance with the General Data Protection Regulation (GDPR), your personal data will be processed lawfully, fairly, and securely. We collect and use your personal data solely for recruitment purposes, including sharing it with our client(s) for employment consideration. You have the right to request access, correction, or deletion of your data at any time. We are committed to maintaining the confidentiality and security of your information throughout the recruitment process.</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1793246697,
+            "expiryDate": 1798430697,
+            "applicationLink": "https://himalayas.app/companies/pragmatike/jobs/native-php-developer-395288098?utm_source=api",
+            "guid": "https://himalayas.app/companies/pragmatike/jobs/native-php-developer-395288098"
+        },
+        {
+            "title": "PHP developer",
+            "excerpt": "Hivex is looking for a talented PHP Developer to join our dynamic team and contribute to exciting projects\ufeff Requirements:\ufeff- 3+ years of professional experience in PHP development.",
+            "companyName": "Hivex",
+            "companySlug": "hivex",
+            "companyLogo": "https://cdn-images.himalayas.app/tscbts3inxevaxnd6lj8tvl4xm7v",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Mid-level"
+            ],
+            "currency": null,
+            "locationRestrictions": [],
+            "timezoneRestrictions": [
+                -11,
+                -10,
+                -9.5,
+                -9,
+                -8,
+                -7,
+                -6,
+                -5,
+                -4,
+                -3.5,
+                -3,
+                -2,
+                -1,
+                0,
+                1,
+                2,
+                3,
+                3.5,
+                4,
+                4.5,
+                5,
+                5.5,
+                5.75,
+                6,
+                6.5,
+                7,
+                8,
+                8.75,
+                9,
+                9.5,
+                10,
+                10.5,
+                11,
+                12,
+                12.75,
+                13,
+                14
+            ],
+            "categories": [
+                "PHP-Developer",
+                "Web-Developer",
+                "Backend-Engineer",
+                "WordPress-Developer",
+                "Web-Application-Developer",
+                "PHP-Development",
+                "PHP-Software-Engineer",
+                "Remote-PHP-Developer",
+                "PHP-Engineer",
+                "PHP-Symfony-Developer",
+                "Native-PHP-Developer",
+                "Developer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<p><strong><a href=\"https://himalayas.app/companies/hivex\">Hivex</a> is looking for a talented PHP Developer to join our dynamic team and contribute to exciting projects\ufeff</strong></p><h3>Requirements:</h3><p>\ufeff- 3+ years of professional experience in PHP development.</p><h3>- Strong proficiency in HTML5 and CSS.</h3><p>- 1+ year of experience working with WordPress, including theme and plugin development.<br>- Familiarity with HubSpot API is a plus.<br>- English level - upper-intermediate+ <br>- Excellent problem-solving skills and attention to detail.<br>- Strong communication skills and ability to work in a team environment.</p><h3>Responsibilities: </h3><ul>\n<li>Develop and maintain responsive and user-friendly web applications using HTML5 and CSS.</li>\n<li>Implement server-side logic and database management using solid PHP skills.</li>\n<li>Customize and enhance WordPress websites and plugins to meet client needs.</li>\n<li>Collaborate with designers and other developers to create seamless user experiences.</li>\n<li>Optionally, integrate and work with HubSpot APIs to enhance functionality and performance.</li>\n</ul><h3>What we offer:</h3><ul>\n<li>Remote job with the freedom to work from anywhere in the world.</li>\n<li>Flexible work schedule tailored to your life and work needs.</li>\n<li>Competitive and timely salary.</li>\n<li>Opportunities for professional growth and development.</li>\n<li>The chance to gain experience in various fields and participate in exciting projects.</li>\n<li>Your ideas and initiatives are always welcome and valued.</li>\n</ul><p><strong>\ufeff\ufeff\ufeff</strong></p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1793535626,
+            "expiryDate": 1796990038,
+            "applicationLink": "https://himalayas.app/companies/hivex/jobs/php-developer-8222071015?utm_source=api",
+            "guid": "https://himalayas.app/companies/hivex/jobs/php-developer-8222071015"
+        },
+        {
+            "title": "Mid Senior PHP Developer (Remoto)",
+            "excerpt": "Empresa del sector SaaS log\u00edstica en pleno crecimiento busca incorporar un MID SENIOR BACKEND DEVELOPER: Responsabilidades:\u2022 Ser\u00e1s parte de un equipo multidisciplinario encargado del desarrollo del producto principal de la empresa.",
+            "companyName": "Timup",
+            "companySlug": "timup",
+            "companyLogo": "https://cdn-images.himalayas.app/oxhuta2u5d93txks2lsmf47v1osy",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Mid-level",
+                "Senior"
+            ],
+            "currency": null,
+            "locationRestrictions": [
+                "Spain"
+            ],
+            "timezoneRestrictions": [
+                0,
+                1
+            ],
+            "categories": [
+                "Backend-Engineer",
+                "PHP-Developer",
+                "Software-Developer",
+                "Full-Stack-Developer",
+                "Senior-PHP-Developer",
+                "Mid-Level-PHP-Developer",
+                "Senior-PHP-Engineer",
+                "Senior-PHP-Development"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<p>Empresa del sector SaaS log\u00edstica en pleno crecimiento busca incorporar un MID SENIOR BACKEND DEVELOPER: </p><h3>Responsabilidades:</h3><ul>\n<li>Ser\u00e1s parte de un equipo multidisciplinario encargado del desarrollo del producto principal de la empresa.</li>\n<li>Desarrollar\u00e1s e implementar\u00e1s soluciones avanzadas, robustas y escalables que mantendr\u00e1n a la empresa tecnol\u00f3gicamente a la vanguardia.</li>\n<li>Trabajar\u00e1s en estrecha colaboraci\u00f3n con el equipo, proponiendo y aplicando mejoras en todas las \u00e1reas.</li>\n<li>Participar\u00e1s en la toma de decisiones de implementaci\u00f3n y arquitectura, decidiendo junto al equipo qu\u00e9 tecnolog\u00edas y lenguajes usar para nuevas necesidades de desarrollo.</li>\n<li>Contribuir\u00e1s al crecimiento del equipo y ayudar\u00e1s a posicionar el producto de la empresa como uno de los mejores del mercado.</li>\n</ul><p><strong>Su stack:</strong> \ufeffPHP 8 (Symfony 5), MySQL, Redis, Vue, GitHub, AWS, JAVA17, Elas0csearch, Jenkins, DynamoDB, SNS, SQS</p><h3>Requisitos</h3><ul>\n<li>M\u00e1s de 2 a\u00f1os de experiencia significativa con PHP con  Symfony como framework</li>\n<li>Experiencia en el desarrollo de APIs RESTful y en integraciones con terceros</li>\n<li>Enfoque en la calidad del c\u00f3digo (Hexagonal)</li>\n<li>Experiencia en testing</li>\n<li>Conocimientos de bases de datos relacionales</li>\n<li>Deseables conocimientos de Vue u otros frameworks de JS </li>\n<li>Valorable conocimiento en JAVA y Spring</li>\n<li>Conocimiento en Docker y experiencia trabajando en entornos de AWS</li>\n<li>Conocimiento en DDD y Event Driven Design</li>\n<li>\u00c9nfasis en la calidad del c\u00f3digo</li>\n</ul><h3>Beneficios</h3><ul>\n<li>Trabajo remoto. Oficinas en Barcelona</li>\n<li>Flexibilidad horaria (entrada y salida) y jornada intensiva los viernes</li>\n<li>23 d\u00edas laborables de vacaciones + d\u00eda de cumplea\u00f1os</li>\n<li>Retribuci\u00f3n flexible a trav\u00e9s de Cobee</li>\n<li>Formaciones internas</li>\n</ul><p>Estamos buscando personas apasionadas por la tecnolog\u00eda y con ganas de seguir creciendo. Si crees que cumples con el perfil, \u00a1nos encantar\u00eda conocerte!</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1793242045,
+            "expiryDate": 1798426043,
+            "applicationLink": "https://himalayas.app/companies/timup/jobs/mid-senior-php-developer-remoto?utm_source=api",
+            "guid": "https://himalayas.app/companies/timup/jobs/mid-senior-php-developer-remoto"
+        },
+        {
+            "title": "818 | Senior PHP Developer (Short term)",
+            "excerpt": "Intetics Inc.  is a leading American technology company providing custom software application development, distributed professional teams creation, software product quality assessment, and \u201call-things-digital\u201d solutions built with SMAC, RPA, AI/ML, IoT, blockchain, and GIS/UAV/LBS technologies, is looking for a Senior PHP Developer to enrich its team with a skilled professional to spread the company\u2019s ideas, vision, content, and messages.",
+            "companyName": "Intetics",
+            "companySlug": "intetics",
+            "companyLogo": "https://cdn-images.himalayas.app/agxnw11wrfekokmuqh9orm4m1n1q",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Senior"
+            ],
+            "currency": null,
+            "locationRestrictions": [
+                "Ukraine"
+            ],
+            "timezoneRestrictions": [
+                2,
+                3
+            ],
+            "categories": [
+                "PHP-Development",
+                "Backend-Development",
+                "Software-Engineer",
+                "Web-Development",
+                "Senior-PHP-Developer",
+                "Senior-PHP-Development",
+                "Senior-PHP-Engineer",
+                "Senior-Full-Stack-PHP-Developer",
+                "Senior-PHP-Architect",
+                "Senior-PHP-Tech-Lead",
+                "Lead-PHP-Developer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<p><a href=\"https://himalayas.app/companies/intetics\">Intetics</a> Inc. is a leading American technology company providing custom software application development, distributed professional teams creation, software product quality assessment, and \u201call-things-digital\u201d solutions built with SMAC, RPA, AI/ML, IoT, blockchain, and GIS/UAV/LBS technologies, is looking for a Senior PHP Developer to enrich its team with a skilled professional to spread the company\u2019s ideas, vision, content, and messages.</p><h3>Responsibilities</h3><ul>\n<li>Design, develop, and test complex web applications using PHP and related technologies.</li>\n<li>Provide technical guidance and support to team members, including code reviews and knowledge sharing.</li>\n<li>Collaborate with cross-functional teams to define, design, and ship new features and functionality.</li>\n<li>Ensure the quality, performance, and scalability of our solutions through automated testing and continuous integration.</li>\n<li>Participate in the full software development life cycle, including planning, execution, and maintenance.</li>\n<li>Proactively identify and resolve technical issues and bugs.</li>\n<li>Stay up-to-date with emerging trends and technologies in web development.</li>\n</ul><h3>Requirements</h3><ul>\n<li>Bachelor's degree in Computer Science or a related field.</li>\n<li>At least 5 years of experience developing web applications using PHP and related technologies.</li>\n<li>Strong proficiency in PHP, MySQL, HTML5, CSS3, and JavaScript.</li>\n<li>Experience with Laravel or a similar PHP framework.</li>\n<li>Knowledge of front-end frameworks such as React, Angular, or Vue.js.</li>\n<li>Familiarity with Git and Agile development methodologies.</li>\n<li>Excellent written and verbal communication skills in English.</li>\n</ul><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1792515510,
+            "expiryDate": 1797699510,
+            "applicationLink": "https://himalayas.app/companies/intetics/jobs/818-senior-php-developer-short-term?utm_source=api",
+            "guid": "https://himalayas.app/companies/intetics/jobs/818-senior-php-developer-short-term"
+        },
+        {
+            "title": "PHP Software Developer",
+            "excerpt": "\u2022 Very competitive salary \u2022 Dynamic company culture \u2022 Health care benefits PTO PHP SENIOR roll.",
+            "companyName": "Synergy America, Inc",
+            "companySlug": "synergy-america-inc",
+            "companyLogo": "https://cdn-images.himalayas.app/8hsld6es3w0qxitahun670y98yps",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Senior"
+            ],
+            "currency": null,
+            "locationRestrictions": [
+                "United States"
+            ],
+            "timezoneRestrictions": [
+                -10,
+                -9,
+                -8,
+                -7,
+                -6,
+                -5,
+                14
+            ],
+            "categories": [
+                "PHP-Developer",
+                "Software-Developer",
+                "Backend-Engineer",
+                "Web-Developer",
+                "Senior-PHP-Developer",
+                "PHP-Software-Engineer",
+                "PHP-Development",
+                "PHP-Engineer",
+                "PHP-Symfony-Developer",
+                "PHP-Full-Stack-Developer",
+                "Lead-PHP-Developer",
+                "Native-PHP-Developer",
+                "Developer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<ul>\n<li>Very competitive salary \u2022 Dynamic company culture \u2022 Health care benefits PTO PHP SENIOR roll. Can be remote. Must be able to work well with a team. Contract or Perm. Open with salary or rate. Stressed SENIOR several times. Does not want someone \u201cgreen\u201d .</li>\n</ul><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1794415118,
+            "expiryDate": 1799599118,
+            "applicationLink": "https://himalayas.app/companies/synergy-america-inc/jobs/php-software-developer?utm_source=api",
+            "guid": "https://himalayas.app/companies/synergy-america-inc/jobs/php-software-developer"
+        },
+        {
+            "title": "Fullstack Developer (PHP, Vue)",
+            "excerpt": "Og\u0142oszenie o Prac\u0119: Fullstack DeveloperPoszukujemy do\u015bwiadczonego Fullstack Developera do naszego zespo\u0142u.",
+            "companyName": "EAGERDEVS.COM",
+            "companySlug": "eagerdevs-com",
+            "companyLogo": "https://cdn-images.himalayas.app/3lplr3vek69944ct12o576v49qh3",
+            "employmentType": "Contractor",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Mid-level"
+            ],
+            "currency": null,
+            "locationRestrictions": [
+                "Poland"
+            ],
+            "timezoneRestrictions": [
+                1
+            ],
+            "categories": [
+                "Full-Stack-Developer",
+                "Full-Stack-Engineer",
+                "Backend-Engineer",
+                "Front-End-Developer",
+                "Web-Developer",
+                "PHP-Full-Stack-Developer",
+                "Part-Time-Full-Stack-Developer-(Laravel-Vue)",
+                "Mid-Level-Full-Stack-Developer-(Laravel-Vue)",
+                "Mid-Level-Full-Stack-Developer-(JavaScript-PHP)",
+                "Mid-Level-Full-Stack-Developer-(PHP)"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<h3>Og\u0142oszenie o Prac\u0119: Fullstack Developer</h3><p>Poszukujemy do\u015bwiadczonego <strong>Fullstack Developera</strong> do naszego zespo\u0142u. Je\u015bli masz pasj\u0119 do tworzenia nowoczesnych aplikacji i chcesz pracowa\u0107 z najnowszymi technologiami, to ta oferta jest dla Ciebie!</p><h3>Wymagania:</h3><ul>\n<li>\n<strong>PHP 8.2</strong>  do\u015bwiadczenie w pracy z najnowsz\u0105 wersj\u0105 PHP</li>\n<li>\n<strong>Azure VM + nginx</strong>  znajomo\u015b\u0107 konfiguracji i zarz\u0105dzania wirtualnymi maszynami na platformie Azure, oraz konfiguracji serwera nginx</li>\n<li>\n<strong>PostgreSQL</strong>  dobra znajomo\u015b\u0107 pracy z bazami danych PostgreSQL</li>\n<li>\n<strong>Vue 3</strong>  do\u015bwiadczenie w pracy z frameworkiem Vue.js (w tym najnowsza wersja)</li>\n<li>\n<strong>Tailwind CSS</strong>  umiej\u0119tno\u015b\u0107 pracy z Tailwind CSS do budowy responsywnych i nowoczesnych interfejs\u00f3w</li>\n</ul><ul><li>\n<strong>TypeScript</strong>  do\u015bwiadczenie z j\u0119zykiem TypeScript w kontek\u015bcie aplikacji webowych<p></p>\n<h3>\ufeff\ufeff</h3>\n</li></ul><h3>Oferujemy:</h3><ul>\n<li>Kontrakt B2B</li>\n<li>100% Remote</li>\n<li>Udzia\u0142 w rozwoju innowacyjnych projekt\u00f3w</li>\n</ul><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1792717431,
+            "expiryDate": 1797901430,
+            "applicationLink": "https://himalayas.app/companies/eagerdevs-com/jobs/fullstack-developer-php-vue?utm_source=api",
+            "guid": "https://himalayas.app/companies/eagerdevs-com/jobs/fullstack-developer-php-vue"
+        },
+        {
+            "title": "Mid/Sr PHP Developer",
+            "excerpt": "Human Power BG is an HR agency that offers consultations and recruitment for some of the best companies in Bulgaria.",
+            "companyName": "Human Power BG",
+            "companySlug": "human-power-bg",
+            "companyLogo": "https://cdn-images.himalayas.app/5ujx1p2mlcgkg6ji9h2etf2c3wg3",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Senior"
+            ],
+            "currency": null,
+            "locationRestrictions": [
+                "Romania"
+            ],
+            "timezoneRestrictions": [
+                2
+            ],
+            "categories": [
+                "PHP-Developer",
+                "Backend-Engineer",
+                "Web-Developer",
+                "API-Developer",
+                "Software-Developer",
+                "Senior-PHP-Developer",
+                "Senior-PHP-Development",
+                "Senior-PHP-Engineer",
+                "Senior-Full-Stack-PHP-Developer",
+                "Senior-PHP-Tech-Lead",
+                "Lead-PHP-Developer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<p><em><a href=\"https://himalayas.app/companies/human-power-bg\">Human Power BG</a> is an HR agency that offers consultations and recruitment for some of the best companies in Bulgaria.</em></p><p><em>\ufeff~~~</em>\ufeff\ufeff</p><p><strong>Our client </strong>is one of the world-leading service providers for the online market environment. We are providing to online merchants a wide range of services, such as but not limited to payment processing solutions, gateway services, support and call center services, fraud prevention services, and chargeback dispute management.</p><p><strong>Our client</strong>, with the headquarter in California, the USA is now in the expanding process, getting present into the European market with an office located in Bucharest, Romania. Our goal is to build a team of professionals who can promote the brand and services, develop new products and services and improve the existing ones, sustain the operational processes and maintain the high quality of services to which our clients are used with.</p><h3>Our services:</h3><ul>\n<li>dispute prevention</li>\n<li>chargeback reduction</li>\n<li>revenue recovery</li>\n<li>integration</li>\n<li>payment gateway</li>\n<li>merchant services</li>\n</ul><h3>Job description:</h3><ul>\n<li>Web application development</li>\n<li>API development</li>\n<li>API integrations</li>\n</ul><h3>Requirements:</h3><ul>\n<li>Knowledge in software development with PHP</li>\n<li>Experience with HTML, CSS, XML</li>\n<li>Experience with Zend, Symphony and Laravel</li>\n<li>Frontend experience (optional)</li>\n<li>Proven experience as a Laravel or PHP Developer for 3 years</li>\n<li>Advanced knowledge of Restful concepts and APIs</li>\n<li>Good working knowledge in design and query optimization of databases (PostgreSQL)</li>\n<li>Proven knowledge of the common PHP or web server exploits and their solutions</li>\n<li>Understanding fundamental design principles behind a scalable application</li>\n<li>Understanding of code versioning tools, such as Git</li>\n<li>Good knowledge of front-end technologies like HTML5, CSS3, and JavaScript (Vue, jQuery)</li>\n</ul><h3>Benefits:</h3><ul>\n<li>Attractive salary, bonuses and rewards for high-quality work</li>\n<li>Flexible working time and working from home</li>\n<li>Professional and friendly working environment</li>\n</ul><p>If this position is of interest to you and you meet the requirements, please send your updated CV.\ufeff<br><br>For any questions you may have, please contact us:<br><strong><em>0878 344 034 </em></strong><em>\u0438\u043b\u0438<strong> </strong></em>\ufeff\ufeff</p><h3>Thank you!</h3><h3>~~~~~~~~~~\ufeff\ufeff</h3><p>We will contact only approved candidates!<br>Our services are free of charge to all applicants.<br><br>***<br><br>All candidates will be treated in strict confidence.<br><br>All data provided by you is protected by the meaning of the Personal Data Protection Law and will be used only for the purposes of this selection.<br><br>***<br><br>Human Power has an indefinite license \u2116 3084 issued by the National Employment Agency to provide services in the field of human resources.<br><br>***</p><h3>Human Power is part of BNI Industry.</h3><h3>\ufeff</h3><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1793538687,
+            "expiryDate": 1795135018,
+            "applicationLink": "https://himalayas.app/companies/human-power-bg/jobs/mid-sr-php-developer?utm_source=api",
+            "guid": "https://himalayas.app/companies/human-power-bg/jobs/mid-sr-php-developer"
+        },
+        {
+            "title": "Senior Full Stack PHP Developer, Product Catalogue and Quoting",
+            "excerpt": "Senior Full Stack PHP Developer \u2014 Product Catalogue & QuotingCompany MissionAt RestaurantSupply.",
+            "companyName": "RestaurantSupply.com",
+            "companySlug": "restaurantsupply-com",
+            "companyLogo": "https://cdn-images.himalayas.app/uyr9pmewyp7okebn0ypd82xosp0o",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Senior"
+            ],
+            "currency": null,
+            "locationRestrictions": [
+                "Albania",
+                "Andorra",
+                "Austria",
+                "Belarus",
+                "Belgium",
+                "Bosnia and Herzegovina",
+                "Bulgaria",
+                "Croatia",
+                "Cyprus",
+                "Czechia",
+                "Denmark",
+                "Estonia",
+                "Faroe Islands",
+                "Finland",
+                "France",
+                "Germany",
+                "Gibraltar",
+                "Greece",
+                "Guernsey",
+                "Holy See (Vatican City State)",
+                "Hungary",
+                "Iceland",
+                "Ireland",
+                "Isle of Man",
+                "Italy",
+                "Jersey",
+                "Kosovo",
+                "Latvia",
+                "Liechtenstein",
+                "Lithuania",
+                "Luxembourg",
+                "Malta",
+                "Moldova",
+                "Monaco",
+                "Montenegro",
+                "Netherlands",
+                "North Macedonia",
+                "Norway",
+                "Poland",
+                "Portugal",
+                "Romania",
+                "San Marino",
+                "Serbia",
+                "Slovakia",
+                "Slovenia",
+                "Spain",
+                "Svalbard and Jan Mayen",
+                "Sweden",
+                "Switzerland",
+                "Ukraine",
+                "United Kingdom",
+                "\u00c5land Islands"
+            ],
+            "timezoneRestrictions": [
+                -1,
+                0,
+                1,
+                2,
+                3
+            ],
+            "categories": [
+                "Full-Stack-Developer",
+                "PHP-Developer",
+                "Software-Engineer",
+                "Backend-Engineer",
+                "Web-Developer",
+                "Senior-Full-Stack-PHP-Developer",
+                "Senior-PHP-Developer",
+                "PHP-Full-Stack-Developer",
+                "Senior-PHP-Development",
+                "Senior-PHP-Engineer",
+                "Senior-Full-Stack-Laravel-React-Developer",
+                "Senior-Fullstack-Web-Application-Developer",
+                "Full-Stack-Developer-(PHP-TypeScript)",
+                "Senior-Fullstack-Developer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<h3>Senior Full Stack PHP Developer \u2014 Product Catalogue &amp; Quoting</h3><h3>Company Mission</h3><p>At <a href=\"https://himalayas.app/companies/restaurantsupply-com\">RestaurantSupply.com</a>, our mission is to help customers save time and money when purchasing commercial kitchen equipment and supplies. We combine a customer-centric shopping experience with our industry buying power to make purchasing commercial kitchen equipment easier, more efficient, and more cost-effective.</p><h3>Role Overview</h3><p>We are looking for a Senior Full Stack PHP Developer to own the architecture and development of our product catalogue and quoting platform. This is an opportunity to build a new product from the ground up, establish its technical foundations, and shape how we manage and present complex product information at scale.The platform will power our product catalogue and quoting capabilities, bringing together product information from manufacturers and other sources into a structured, reliable, and scalable system.</p><p>Your primary focus will be product information management (PIM), data modeling, large-scale data ingestion, and building a maintainable, monitorable, and scalable application. You'll design systems that can ingest, normalize, validate, and manage millions of product records while supporting accurate product information and flexible quoting functionality.You'll work primarily with PHP and Symfony on the backend, using caching, queues, and asynchronous processing to support reliable performance at scale. You'll also build web crawling and scraping capabilities, develop REST APIs, and contribute to a modern JavaScript frontend using React.This is a hands-on engineering role. You'll own both architecture and implementation, working alongside our existing developers and collaborating with colleagues responsible for reviewing product data. We're looking for someone who combines strong technical judgment with attention to detail, curiosity, and a sense of ownership.</p><h3>Responsibilities</h3><h3>Architecture and Product Development</h3><ul>\n<li><p>Own the technical architecture of the product catalogue and quoting platform, designing for scalability, maintainability, reliability, and observability.</p></li>\n<li><p>Design robust data models for products, variants, specifications, pricing, configurable options, accessories, and discounts.</p></li>\n<li><p>Build and maintain the PHP/Symfony backend, including REST APIs and integrations.</p></li>\n<li><p>Establish development standards, automated testing practices, and architectural patterns that support long-term maintainability.</p></li>\n</ul><h3>Product Information Management and Data Ingestion</h3><ul>\n<li><p>Design and maintain data ingestion pipelines that collect and process large volumes of manufacturer product information.</p></li>\n<li><p>Build reliable web crawling and scraping systems to gather product specifications, descriptions, images, and other relevant data.</p></li>\n<li><p>Develop data normalization, validation, deduplication, and enrichment processes to create consistent, accurate product records from multiple sources.</p></li>\n<li><p>Design mechanisms to identify incomplete or inconsistent records, handle ingestion failures, and support efficient product data review and correction.</p></li>\n<li><p>Build scalable processes for initial imports, incremental updates, and ongoing product data maintenance.</p></li>\n</ul><h3>Backend Engineering and Reliability</h3><ul>\n<li><p>Implement asynchronous processing and background jobs using Symfony Messenger and message queues.</p></li>\n<li><p>Develop caching strategies using Redis or similar technologies while maintaining data consistency.</p></li>\n<li><p>Design robust failure handling, retries, and recovery processes for ingestion pipelines and background workers.</p></li>\n<li><p>Implement monitoring, logging, metrics, error tracking, and alerting to maintain production reliability.</p></li>\n<li><p>Identify performance bottlenecks and continuously improve application performance and resource utilization.</p></li>\n</ul><h3>Quoting and Frontend Development</h3><ul>\n<li><p>Build quoting functionality that supports projects, line items, pricing, markup, and customer-ready quotes.</p></li>\n<li><p>Develop and maintain REST APIs that support the catalogue and quoting experience.</p></li>\n<li><p>Build customer-facing and internal interfaces using modern JavaScript, with React preferred.</p></li>\n<li><p>Collaborate with internal stakeholders to translate product data requirements and quoting workflows into practical technical solutions.</p></li>\n</ul><h3>Collaboration and Continuous Improvement</h3><ul>\n<li><p>Work closely with existing developers and colleagues responsible for reviewing product information.</p></li>\n<li><p>Take ownership of technical challenges from initial design through implementation, deployment, and ongoing optimization.</p></li>\n<li><p>Identify opportunities to simplify workflows, improve data quality, and reduce operational complexity.</p></li>\n<li><p>Evaluate and use AI coding tools and other technologies where they can improve development efficiency and product quality.</p></li>\n</ul><h3>Qualifications and Requirements</h3><h3>Required</h3><ul>\n<li><p>At least 5 years of professional software development experience.</p></li>\n<li><p>Expert-level hands-on experience with PHP 8 and Symfony.</p></li>\n<li><p>Proven experience building or maintaining product information management (PIM) systems, product catalogue platforms, or comparable product data platforms.</p></li>\n<li><p>Experience designing and operating large-scale data ingestion pipelines, ideally involving 1 million or more records.</p></li>\n<li><p>Strong data modeling skills and deep experience with relational databases such as PostgreSQL and ORM frameworks such as Doctrine.</p></li>\n<li><p>Hands-on experience with asynchronous processing, message queues, and background jobs.</p></li>\n<li><p>Strong knowledge of caching systems such as Redis.</p></li>\n<li><p>Experience building reliable web crawling and scraping systems.</p></li>\n<li><p>Solid experience designing and consuming REST APIs.</p></li>\n<li><p>Practical experience with production monitoring, logging, error tracking, and troubleshooting.</p></li>\n<li><p>Strong problem-solving skills and the ability to take ownership of complex technical challenges.</p></li>\n</ul><h3>Nice to Have</h3><ul>\n<li><p>Experience building quoting, CPQ (configure, price, quote), or product configuration software.</p></li>\n<li><p>Experience working with complex ecommerce product catalogues, manufacturer data, or product feeds.</p></li>\n<li><p>Experience with React and modern JavaScript development.</p></li>\n<li><p>Experience with automated testing and CI/CD pipelines.</p></li>\n<li><p>Familiarity with AI-assisted product data enrichment or classification.</p></li>\n<li><p>Knowledge of commercial kitchen equipment, foodservice supplies, or the broader equipment distribution industry.</p></li>\n<li><p>Comfortable using AI coding tools to improve development productivity.</p></li>\n</ul><h3>Personal Qualities</h3><ul>\n<li><p>Exceptional attention to detail, particularly when working with complex product data.</p></li>\n<li><p>Analytical and systems-oriented thinking.</p></li>\n<li><p>Creative problem-solving and a willingness to challenge inefficient approaches.</p></li>\n<li><p>Strong sense of ownership and accountability.</p></li>\n<li><p>Ability to learn new systems and business domains quickly.</p></li>\n<li><p>Collaborative working style and openness to feedback.</p></li>\n</ul><h3>Working Hours</h3><p>This is a full-time, remote position open to candidates based in Europe.</p><p>You must be able to maintain regular working-hour overlap with our team between 10:00 a.m. and 7:00 p.m. Paris time (CET in winter and CEST in summer).</p><h3>Why Work With Us?</h3><p>At <a href=\"https://himalayas.app/companies/restaurantsupply-com\">RestaurantSupply.com</a>, you'll have the opportunity to build a business-critical product from the ground up and directly influence its architecture, capabilities, and long-term direction.</p><p>You'll work on meaningful engineering challenges involving complex product data, large-scale ingestion, automation, and quoting workflows. Your work will directly support our ecommerce operations and help improve how customers discover products and purchase commercial kitchen equipment.</p><p>We value ownership, practical problem-solving, collaboration, and continuous improvement. You'll have the opportunity to contribute ideas, make technical decisions, and see the impact of your work across the business.</p><h3>Perks and Benefits</h3><ul>\n<li><p>Fully remote work from anywhere within Europe, subject to the applicable employment arrangement.</p></li>\n<li><p>Meaningful ownership of a new product and its technical architecture.</p></li>\n<li><p>Challenging engineering work involving large-scale data and real business problems.</p></li>\n<li><p>A collaborative environment where new ideas and better solutions are encouraged.</p></li>\n</ul><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1793533082,
+            "expiryDate": 1798531102,
+            "applicationLink": "https://himalayas.app/companies/restaurantsupply-com/jobs/senior-full-stack-php-developer-product-catalogue-and-quoting?utm_source=api",
+            "guid": "https://himalayas.app/companies/restaurantsupply-com/jobs/senior-full-stack-php-developer-product-catalogue-and-quoting"
+        },
+        {
+            "title": "Senior PHP Software Engineer (Symfony)",
+            "excerpt": "Join our team as a Senior PHP Software Engineer(Symfony)and work on advanced backend solutions built with the latest technologies.",
+            "companyName": "Spyrosoft Ltd",
+            "companySlug": "spyrosoft-ltd",
+            "companyLogo": "https://cdn-images.himalayas.app/in1876qao94bj9iog8vmsks877vd",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Senior"
+            ],
+            "currency": null,
+            "locationRestrictions": [
+                "Poland"
+            ],
+            "timezoneRestrictions": [
+                1
+            ],
+            "categories": [
+                "Software-Engineer",
+                "PHP-Software-Engineer",
+                "Backend-Engineer",
+                "Web-Developer",
+                "Senior-PHP-Engineer",
+                "Senior-PHP-Developer",
+                "Senior-Symfony-Architect",
+                "Senior-PHP-Architect",
+                "Senior-Full-Stack-PHP-Developer",
+                "Senior-PHP-Tech-Lead",
+                "PHP-Symfony-Developer",
+                "Senior-PHP-Development",
+                "Lead-PHP-Engineer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<p>Join our team as a Senior <strong>PHP Software Engineer</strong><strong>(Symfony)</strong>and work on advanced backend solutions built with the latest technologies. We are looking for someone who thrives in complex architecture, enjoys designing scalable systems, and cares deeply about code quality.</p><h3>About the project</h3><p>You will be developing the backend for modern systems using <strong>PHP 8.4+, Symfony 7.x (LTS)</strong>, <strong>DDD / Hexagonal Architecture</strong>, <strong>event\u2011driven communication</strong>, and tools like <strong>Kafka, Redis, MySQL</strong>. We follow best engineering practices, maintain clear documentation, and rely on a mature testing and delivery approach.</p><h3>Your responsibilities</h3><ul>\n<li><p>Designing and developing backend services in PHP and Symfony</p></li>\n<li><p>Creating and maintaining <strong>REST APIs</strong> in line with <strong>OpenAPI 3.x</strong> standards</p></li>\n<li><p>Implementing solutions in an <strong>event\u2011driven architecture</strong></p></li>\n<li><p>Working with <strong>DDD</strong> and <strong>Hexagonal Architecture</strong></p></li>\n<li><p>Collaborating with the team on process and data\u2011flow design</p></li>\n<li><p>Preparing unit tests, integration tests, contract tests, and event\u2011processing tests</p></li>\n<li><p>Participating in code reviews and ensuring high code quality</p></li>\n<li><p>Creating and updating clear and maintainable technical documentation</p></li>\n</ul><div>\n<h3>Requirements</h3>\n<ul>\n<li><p>Very good knowledge of <strong>PHP 8.4+</strong></p></li>\n<li><p>Hands\u2011on experience with <strong>Symfony 7.x (LTS)</strong></p></li>\n<li><p>Practical experience with <strong>Magento or Laravel</strong></p></li>\n<li><p>Understanding of <strong>REST API</strong> design and <strong>OpenAPI 3.x</strong></p></li>\n<li><p>Experience with <strong>DDD</strong> and <strong>Hexagonal Architecture</strong></p></li>\n<li><p>Ability to work with <strong>event\u2011driven architecture</strong></p></li>\n<li><p>Experience with <strong>Apache Kafka</strong></p></li>\n<li><p>Practical knowledge of <strong>MySQL 8+</strong> and ORM tools (e.g., Doctrine)</p></li>\n<li><p>Experience with <strong>Redis</strong></p></li>\n<li><p>Knowledge of <strong>MongoDB</strong> \u2014 nice to have</p></li>\n<li><p>Very good knowledge of <strong>PHPUnit</strong></p></li>\n<li><p>Experience with the <strong>Test\u2011First</strong> approach</p></li>\n<li><p>Familiarity with <strong>Git</strong>, code review practices, and tools like <strong>Jira</strong> and <strong>Confluence</strong></p></li>\n</ul>\n<div>\n<h3>Why join us</h3>\n<ul>\n<li><p>Diverse projects and the opportunity to work with current technology stacks</p></li>\n<li><p>A stable collaboration within an experienced and supportive team</p></li>\n<li><p>Clear processes and a mature approach to architecture and code quality</p></li>\n<li><p>Real influence on project decisions and technical solutions</p></li>\n</ul>\n</div>\n</div><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1793247440,
+            "expiryDate": 1798431439,
+            "applicationLink": "https://himalayas.app/companies/spyrosoft-ltd/jobs/senior-php-software-engineer-symfony?utm_source=api",
+            "guid": "https://himalayas.app/companies/spyrosoft-ltd/jobs/senior-php-software-engineer-symfony"
+        },
+        {
+            "title": "PHP Developer",
+            "excerpt": "We are looking for a PHP Developer responsible for managing back-end services and the interchange of data between the server and the users.",
+            "companyName": "5centsCDN",
+            "companySlug": "5centscdn",
+            "companyLogo": "",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Mid-level"
+            ],
+            "currency": null,
+            "locationRestrictions": [
+                "United States"
+            ],
+            "timezoneRestrictions": [
+                -10,
+                -9,
+                -8,
+                -7,
+                -6,
+                -5,
+                14
+            ],
+            "categories": [
+                "PHP-Developer",
+                "Backend-Engineer",
+                "Web-Developer",
+                "Software-Developer",
+                "PHP-Development",
+                "PHP-Software-Engineer",
+                "Remote-PHP-Developer",
+                "PHP-Engineer",
+                "PHP-Symfony-Developer",
+                "Native-PHP-Developer",
+                "Developer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<p>We are looking for a PHP Developer responsible for managing back-end services and the interchange of data between the server and the users. Your primary focus will be the development of all server-side logic, definition and maintenance of the central database, and ensuring high performance and responsiveness to requests from the front-end. You will also be responsible for integrating the front-end elements built by your co-workers into the application. Therefore, a basic understanding of front-end technologies is necessary as well. We are looking for someone who will be responsible for building websites, oftentimes based on a CMS such as WordPress, Laravel, Shopify, or custom applications. However, he/she should be comfortable developing without a framework. Other tasks might include weekly status/planning meetings, code review, and testing.  </p><h3></h3><h3> Key Responsibilities </h3><p><strong>\ufeff\ufeff<strong>This includes but are not limited to:</strong>\ufeff</strong></p><ul>\n<li><h3><strong>Write clean, well-designed code.</strong></h3></li>\n<li><h3><strong>Produce detailed specifications.</strong></h3></li>\n<li><p><strong>Troubleshoot, test, and maintain the core product software and databases to ensure strong optimization and functionality.</strong></p></li>\n<li><p><strong>Contribute to all phases of the development lifecycle.</strong></p></li>\n<li><h3><strong>Follow industry best practices.</strong></h3></li>\n<li><p><strong>Develop and deploy new features to facilitate related procedures and tools if necessary.</strong></p></li>\n</ul><h3><strong> Requirements</strong></h3><p><strong><strong>\ufeff\ufeff<strong>This includes but are not limited to:</strong>\ufeff</strong></strong></p><ul>\n<li><p><strong><strong>Proven software development experience in PHP.</strong></strong></p></li>\n<li><p><strong><strong>Understanding of open source projects like Joomla, Drupal, Wikis, osCommerce, etc.</strong></strong></p></li>\n<li><p><strong><strong>Demonstrable knowledge of web technologies including HTML, CSS, Javascript, AJAX, etc.</strong></strong></p></li>\n<li><p><strong><strong>Good knowledge of relational databases, version control tools, and developing web services.</strong></strong></p></li>\n<li><p><strong><strong>Experience in common third-party APIs (Google, Facebook, eBay, etc).</strong></strong></p></li>\n<li><p><strong><strong>Passion for best design and coding practices and a desire to develop new bold ideas.</strong></strong></p></li>\n<li><p><strong><strong>BS/MS degree in Computer Science, Engineering or a related subject.</strong></strong></p></li>\n</ul><p><strong><strong>We are looking for a doer, the type of person that brings a can-do, figure it out type of energy to the job every day, and is willing to jump in and help. If you can picture yourself in this position and it's something that interests you, feel free to apply here! We look forward to having you on our team.</strong></strong></p><p><strong><strong><strong>About <a href=\"https://himalayas.app/companies/5centscdn\">5centsCDN</a></strong><br><br>Our CDN company is dedicated to providing A-grade services with their bandwidth pricing starting at 5 cents per GB. To move in, the clients don't have to make any commitments, sign any contracts, or pay for the setup. Currently, we are proudly serving 2000+ clients that consist of OTT, IPTV, ad agencies, gamers, government agencies, NGOs, and major TV channels.<br><br>Customers are enabled to access any of our 1200+ PoPs located across the globe. Our integrated multi-CDN network allows you to connect to end users with minimum latency limited to the peering relationships of our partners. The advanced, next-generation-centric services and network infrastructure not only help you to connect to your end-users within their ISPs themselves. But also ensures fast, secure, and affordable content delivery.</strong></strong></p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1791690000,
+            "expiryDate": 1796874000,
+            "applicationLink": "https://himalayas.app/companies/5centscdn/jobs/php-developer?utm_source=api",
+            "guid": "https://himalayas.app/companies/5centscdn/jobs/php-developer"
+        },
+        {
+            "title": "Senior PHP/Laravel Developer (Remote \u2013 CET Timezone)",
+            "excerpt": "This is a remote position. We are seeking an experienced Backend Developer with a minimum of 7 years of experience to join our agile, creative team.",
+            "companyName": "Devshore Partners",
+            "companySlug": "devshore-partners",
+            "companyLogo": "https://cdn-images.himalayas.app/qi63rof0sd7et8kj0y27p68b511k",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Senior"
+            ],
+            "currency": null,
+            "locationRestrictions": [
+                "Indonesia"
+            ],
+            "timezoneRestrictions": [
+                7,
+                8,
+                9
+            ],
+            "categories": [
+                "Backend-Engineer",
+                "PHP-Developer",
+                "Laravel-Developer",
+                "Web-Developer",
+                "Software-Engineer",
+                "Senior-PHP-Developer",
+                "Senior-Laravel-Developer",
+                "Senior-PHP-Engineer",
+                "Senior-Full-Stack-PHP-Developer",
+                "Senior-Full-Stack-Engineer-(Laravel-Vue)",
+                "Senior-Full-Stack-Laravel-React-Developer",
+                "Senior-PHP-Development",
+                "Remote-PHP-Developer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<h3>This is a remote position.</h3><div>We are seeking an experienced Backend Developer with a minimum of 7 years of experience to join our agile, creative team. You will be developing a powerful web platform that assists businesses in streamlining operations, communication, and planning.<div>You will work in a small, passionate team where collaboration and responsibility are key. You will have influence across the entire development cycle\u2014from design to testing\u2014in a fast-moving environment that prioritizes innovation and quality.<br><h3>Requirements</h3>\n<ul>\n<li>Strong experience in PHP (Laravel)</li>\n<li>Proficient with HTML, CSS, JavaScript, and MySQL</li>\n<li>Solid understanding of OOP and scalable architecture</li>\n<li>Remote work aligned with CET timezone</li>\n<li>Minimum 7 years of experience</li>\n<li>\u200bFor Indonesian candidates only</li>\n</ul>\n<br>\n</div>\n</div><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1793534334,
+            "expiryDate": 1797811488,
+            "applicationLink": "https://himalayas.app/companies/devshore-partners/jobs/senior-php-laravel-developer-remote-cet-timezone?utm_source=api",
+            "guid": "https://himalayas.app/companies/devshore-partners/jobs/senior-php-laravel-developer-remote-cet-timezone"
+        },
+        {
+            "title": "Sr. PHP Developer with 6+ years",
+            "excerpt": "Position: Sr.  PHP DeveloperRemote(Yes/No): YesExperience: 6+ yrsWorking shift timing: NormalJob Description:Sr.",
+            "companyName": "PradeepIT Consulting Services Pvt Ltd",
+            "companySlug": "pradeepit-consulting-services-pvt-ltd",
+            "companyLogo": "https://cdn-images.himalayas.app/6fab62ojb6wkuftxpvkflmbcqakl",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Senior"
+            ],
+            "currency": null,
+            "locationRestrictions": [
+                "India"
+            ],
+            "timezoneRestrictions": [
+                5.5
+            ],
+            "categories": [
+                "PHP-Developer",
+                "Backend-Engineer",
+                "Web-Developer",
+                "Laravel-Developer",
+                "Software-Engineer",
+                "Senior-PHP-Developer",
+                "Senior-PHP-Development",
+                "Senior-PHP-Engineer",
+                "Senior-Full-Stack-PHP-Developer",
+                "Senior-PHP-Tech-Lead",
+                "Lead-PHP-Developer",
+                "Senior-PHP-Architect",
+                "Staff-PHP-Developer",
+                "Lead-PHP-Engineer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<h3>Position: Sr. PHP Developer</h3><h3>Remote(Yes/No): Yes</h3><h3>Experience: 6+ yrs</h3><h3>Working shift timing: Normal</h3><h3>Job Description:</h3><p>Sr. PHP Developer Having expertise in <strong>Codeigniter, Laravel &amp; Rest API's.</strong></p><p><strong>Role Includes</strong> -</p><ul>\n<li>Developing Products for E-commerce Ecosystem.</li>\n<li>Develop, record, and maintain cutting-edge <strong>web-based PHP applications</strong>.</li>\n<li>Develop backend data services and contribute to increasing existing <strong>APIs.</strong>\n</li>\n</ul><h3>Requirements:</h3><ul>\n<li>Expertise in <strong>Codeigniter, Laravel, MySQL &amp; Rest APIs, and MongoDB.</strong>\n</li>\n<li>Proven experience as a PHP Developer with<strong> at least 6 years</strong> of hands-on development.</li>\n<li>Working experience in any <strong>CMS/e-commerce like Magneto, Open Cart, and WordPress.</strong>\n</li>\n<li>Required good knowledge of <strong>Ajax, jQuery</strong>\n</li>\n<li>Thorough in Object-oriented concepts.</li>\n<li>Knowledge of <strong>Amazon AWS Cloud services.</strong>\n</li>\n<li>Knowledge of<strong> Restful Web services.</strong>\n</li>\n<li>Knowledge of<strong> AngularJs or React is a big plus.</strong>\n</li>\n<li>Have worked on E-Commerce Application Development</li>\n</ul><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1790844466,
+            "expiryDate": 1796028465,
+            "applicationLink": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/sr-php-developer-with-6-years?utm_source=api",
+            "guid": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/sr-php-developer-with-6-years"
+        },
+        {
+            "title": "PHP Developer",
+            "excerpt": "Type of Requisition:PipelineClearance Level Must Currently Possess: NoneClearance Level Must Be Able to Obtain: NonePublic Trust/Other Required:NACI (T1)Job Family: Software EngineeringJob Qualifications:Skills:Application Development, Oracle Database, Web ApplicationsCertifications:NoneExperience:3 + years of related experienceUS Citizenship Required:YesJob Description: Seeking a PHP Web Developer to join the Web Application and Development (WebDev) team.",
+            "companyName": "General Dynamics Information Technology",
+            "companySlug": "general-dynamics-information-technology",
+            "companyLogo": "https://cdn-images.himalayas.app/ohvfbvkyra12vuhjr53nbj4t1ets",
+            "employmentType": "Full Time",
+            "minSalary": 119000,
+            "maxSalary": 161000,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Senior"
+            ],
+            "currency": "USD",
+            "locationRestrictions": [
+                "United States"
+            ],
+            "timezoneRestrictions": [
+                -10,
+                -9,
+                -8,
+                -7,
+                -6,
+                -5,
+                14
+            ],
+            "categories": [
+                "PHP-Developer",
+                "Web-Developer",
+                "Senior-Web-Developer",
+                "Web-Application-Developer",
+                "PHP-Development",
+                "PHP-Software-Engineer",
+                "PHP-Engineer",
+                "Senior-PHP-Developer",
+                "PHP-Symfony-Developer",
+                "Native-PHP-Developer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<h3>Type of Requisition:</h3>Pipeline<p><b>Clearance Level Must Currently Possess:</b></p>None<p><b>Clearance Level Must Be Able to Obtain:</b></p>None<h3>Public Trust/Other Required:</h3>NACI (T1)<p><b>Job Family:</b></p>Software Engineering<h3>Job Qualifications:</h3><h3>Skills:</h3>Application Development, Oracle Database, Web Applications<h3>Certifications:</h3>None<h3>Experience:</h3>3 + years of related experience<h3>US Citizenship Required:</h3>Yes<p><b>Job Description:</b></p><p>Seeking a PHP Web Developer to join the Web Application and Development (WebDev) team.  This is a newly created role that provides critically needed support to a dedicated web application project within the Environmental Protection Agency (EPA), working as part of the Managed Application, Infrastructure, Networking, Enterprise, and Security Services (MAINES) contract.  The Web Developer Sr. works in unison with several matrixed teams across client and contractor organizations.  This role regularly interfaces with clients, software developers, and other technical personnel and functions as a primary technical point of contact and must be experienced and comfortable in a client-facing role. </p><p>An individual in this role will be primarily tasked with PHP web development and will regularly interact with endpoints and have a working understanding of APIs.  The migration effort will require working with customer to analyze the existing features and functionality to determine precise requirements and incorporating improvements into the migrated application.  The migration is expected to be a multi-year effort, and once completed, this role will continue to provide ongoing, regular monitoring and maintenance of the application.</p><p>General position duties include, but are not limited to:</p><ul>\n<li>Develops, codes, deploys, and maintains web applications and websites. Test and create contingency plans for optimal website usability and connectivity.</li>\n<li>Analyzes customer requirements and provides websites according to the client's wide range of moderately complex specifications and needs.</li>\n<li>Collaborates with graphics and web designers to develop web applications and websites.</li>\n<li>Provides thorough testing and finalization of web applications and websites for next level production.</li>\n<li>Maintains and recommends moderately complex updates to websites ensuring changes are implemented without disruption.</li>\n<li>Creates and implements moderately complex contingency plans in preparation of website outages.</li>\n<li>Builds upon current knowledge of relevant programming that will enhance web applications and websites overall functionality.</li>\n<li>Provides guidance and leadership to less-experienced web developer personnel</li>\n</ul><h3>Required Skills/All Required Technologies:</h3><ul>\n<li>BA/BS, Technical Training, Certification(s), or Degree</li>\n<li>3+ years of Computer Science/Information Technology experience</li>\n<li>Highly proficient problem-solving ability</li>\n<li>Ability to apply principles of process improvement &amp; best practices in process documentation</li>\n<li>Ability to independently provide direct support in a client-facing role</li>\n<li>Ability to manage multiple, high-priority projects, tasks, and deadlines and shift focus as necessary</li>\n<li>Excellent interpersonal and problem-solving skills.</li>\n<li>Superior oral and written communications skills.</li>\n<li>Ability to work in a team environment.</li>\n<li>Must work well under pressure.</li>\n<li>Strong customer service orientation.</li>\n<li>Solid organizational skills, including attention to detail and ability to multi-task.</li>\n<li>Technical Skillset &amp; Technology Stack (3+ years practical experience within an organization, unless otherwise stated):</li>\n</ul><ul>\n<li>PHP web development experience.</li>\n<li>JavaScript development experience.</li>\n<li>Moderate experience with Oracle Database, or other such as SQL Server, MySQL.</li>\n<li>Practical experience using Bitbucket (Git) or other Version control system.</li>\n<li>Data entry optimization, form improvements, data analysis and optimization (with respect to Oracle database).</li>\n<li>Familiarity with Administrator role in a Cpanel environment.</li>\n<li>AWS/Azure familiarity [Preferred].</li>\n<li>Familiarity with Atlassian suite tools (Jira, Confluence, BitBucket) used for issue. ticketing, backlog, Scrum board</li>\n<li>Ability to supervise both people and process.</li>\n</ul><h3>Beneficial:</h3><ul>\n<li>Prior experience working on Federal Sector Contracts</li>\n<li>Familiarity with ITIL Agile processes</li>\n</ul>The likely salary range for this position is $119,000 - $161,000. This is not, however, a guarantee of compensation or salary. Rather, salary will be set based on experience, geographic location and possibly contractual requirements and could fall outside of this range.<p><b>Scheduled Weekly Hours:</b></p>40<h3>Travel Required:</h3>None<h3>Telecommuting Options:</h3>Remote<p><b>Work Location:</b></p>Any Location / Remote<p><b>Additional Work Locations:</b></p><h3>Total Rewards at GDIT:</h3>Our benefits package for all US-based employees includes a variety of medical plan options, some with Health Savings Accounts, dental plan options, a vision plan, and a 401(k) plan offering the ability to contribute both pre and post-tax dollars up to the IRS annual limits and receive a company match. To encourage work/life balance, GDIT offers employees full flex work weeks where possible and a variety of paid time off plans, including vacation, sick and personal time, holidays, paid parental, military, bereavement and jury duty leave. GDIT typically provides new employees with 15 days of paid leave per calendar year to be used for vacations, personal business, and illness and an additional 10 paid holidays per year. Paid leave and paid holidays are prorated based on the employee\u2019s date of hire. The GDIT Paid Family Leave program provides a total of up to 160 hours of paid leave in a rolling 12 month period for eligible employees. To ensure our employees are able to protect their income, other offerings such as short and long-term disability benefits, life, accidental death and dismemberment, personal accident, critical illness and business travel and accident insurance are provided or available. We regularly review our Total Rewards package to ensure our offerings are competitive and reflect what our employees have told us they value most.<br><h3>Our Identity Verification Process:</h3>As part of the hiring process, we will ask you to complete an identity verification process that leverages advanced biometrics and artificial intelligence to ensure authenticity and protect against identity fraud. You are expected to be on camera during virtual interviews. We reserve the right to take your picture to verify your identity and prevent fraud. By proceeding, you authorize the collection, processing, and use of your biometric data for identity verification and security purposes.<h3>About Our Work:</h3>We are GDIT. A global technology and professional services company that delivers technology solutions and mission services to every major agency across the U.S. government, defense and intelligence community. Our 26,000 experts extract the power of technology to create immediate value and deliver solutions at the edge of innovation. We operate across 50+ countries worldwide, offering leading mission-ready capabilities in AI, cloud, cyber and software development.Join our Talent Community to stay up to date on our career opportunities and events at<p>gdit.com/tc.</p>Equal Opportunity Employer / Individuals with Disabilities / Protected Veterans<p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1792895363,
+            "expiryDate": 1798079362,
+            "applicationLink": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/php-developer?utm_source=api",
+            "guid": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/php-developer"
+        },
+        {
+            "title": "PHP Developer - Work From Home",
+            "excerpt": "Our client a Canadian software development company is looking for PHP developer to join their already established team in India.",
+            "companyName": "CC Staffing International",
+            "companySlug": "cc-staffing-international",
+            "companyLogo": "https://cdn-images.himalayas.app/sgd3uji7kyowb7vbdqn41wnbqej1",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Mid-level"
+            ],
+            "currency": null,
+            "locationRestrictions": [
+                "India"
+            ],
+            "timezoneRestrictions": [
+                5.5
+            ],
+            "categories": [
+                "PHP-Developer",
+                "Backend-Engineer",
+                "Web-Development",
+                "Software-Developer",
+                "Full-Stack-Developer",
+                "Remote-PHP-Developer",
+                "PHP-Software-Engineer",
+                "Backend-PHP-Developer",
+                "Remote-Web-Developer",
+                "Developer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<p>Our client a Canadian software development company is looking for PHP developer to join their already established team in India. The Developer will support their end customers with sophisticated cloud-based applications and dashboards.</p><p>The work is <strong>fully remote</strong> from the comfort of your home and following India Schedule MON-FRI 9:00 \u2013 18:00. You need to have the infrastructure to support work from home like laptop, internet and UPS.</p><p>An attractive package is provided to those candidates with the skills provided below and with the necessary team spirit and personal character that enjoys the challenges of high-quality development and support.<br><br><strong>Requirements:</strong></p><ul>\n<li>1 to 3 years as PHP developer</li>\n<li>Solid knowledge of the following is MANDATORY:</li>\n</ul><h3>-          HTML and CSS</h3><h3>-          AJAX</h3><h3>-          PHP</h3><h3>-          JavaScript</h3><h3>-          jQuery</h3><h3>-          Bootstrap</h3><h3>-          MySQL</h3><ul>\n<li class=\"\">Developing Web User Interfaces (mandatory)</li>\n<li class=\"\">Minimum 6 months experience with Yii2 framework. (mandatory)</li>\n<li class=\"\">Experience in:</li>\n</ul><p>-          Building flexible &amp; easy to maintain responsive websites</p><p>-          Database queries, performance tuning, triggers etc. MySQL, MSSQL</p><h3>-          GIT or other Version Control</h3><h3>-          JQuery Plugins</h3><p>-          Data analytics and AmChart development a plus.</p><ul>\n<li class=\"\">C++ and C# knowledge are a plus</li>\n<li class=\"\">Experience in Flutter App is a plus</li>\n<li class=\"\">Knowledge of Server Management, maintaining Web Server, deploying applications, Settings up cron Jobs etc. (Desired, but not mandatory)</li>\n<li class=\"\">Proactive and team oriented professional.</li>\n<li class=\"\">Excellent time management skills</li>\n<li class=\"\">Effective communication skills</li>\n<li class=\"\">Excellent Command of English</li>\n</ul><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1792611117,
+            "expiryDate": 1795139495,
+            "applicationLink": "https://himalayas.app/companies/cc-staffing-international/jobs/php-developer-work-from-home?utm_source=api",
+            "guid": "https://himalayas.app/companies/cc-staffing-international/jobs/php-developer-work-from-home"
+        },
+        {
+            "title": "Senior Full Stack Developer - PHP Laravel",
+            "excerpt": "Company Overview At NewRich Network, we empower digital entrepreneurs to turn their dreams into reality.",
+            "companyName": "Newrich Network",
+            "companySlug": "newrich-network",
+            "companyLogo": "https://cdn-images.himalayas.app/4ppsznuht32a7dmsjmyjghbs5el5",
+            "employmentType": "Full Time",
+            "minSalary": null,
+            "maxSalary": null,
+            "salaryPeriod": "annual",
+            "seniority": [
+                "Senior"
+            ],
+            "currency": null,
+            "locationRestrictions": [
+                "Brazil"
+            ],
+            "timezoneRestrictions": [
+                -5,
+                -4,
+                -3,
+                -2
+            ],
+            "categories": [
+                "Fullstack-Development",
+                "Software-Engineer",
+                "PHP-Development",
+                "React",
+                "Web-Development",
+                "Backend-Development",
+                "Frontend-Development",
+                "Laravel-Development",
+                "Senior-Full-Stack-Laravel-React-Developer",
+                "Senior-Full-Stack-PHP-Developer",
+                "Senior-Full-Stack-Engineer-(Laravel-Vue)",
+                "Senior-Laravel-Developer",
+                "Senior-Fullstack-Developer",
+                "Senior-Full-Stack-Development",
+                "Senior-Fullstack-Web-Application-Developer",
+                "PHP-Full-Stack-Developer"
+            ],
+            "parentCategories": [
+                "Developer"
+            ],
+            "description": "<h3>Company Overview</h3><p> At NewRich Network, we empower digital entrepreneurs to turn their dreams into reality. Our mission is simple yet bold: to help people create a balanced, fulfilling lifestyle \u2013 while building wealth and independence along the way.</p><p>We\u2019re a fast-growing team driven by one vision: a world where anyone can work remotely, chase their passion, and live life on their own terms.</p><p>Our platform combines SaaS tools, e-learning programs, and a supportive social network \u2013 a one-stop ecosystem designed for creators, entrepreneurs, and dreamers who want more than just a career.</p><p>We are looking for a full-stack Software Engineer who can contribute across the product \u2014 building new features, improving existing systems, and helping the team work more efficiently. This is a hands-on role for someone who thrives in a dynamic environment and takes ownership of getting things done.</p><p>You will work across our Laravel services (PHP 8.2 / Laravel 10), React frontend (React 18 + TypeScript + Vite), and AWS infrastructure, contributing directly to production code while helping improve workflows, documentation, and processes. We hire for attitude and ownership over perfect technical mastery.</p><p>We believe fulfilling work and a healthy work-life balance is key to living a NewRich Lifestyle.</p><p>If you\u2019re motivated, ambitious, and ready to grow with us, we want to hear from you!</p><h3>Requirements</h3><ul><ul>\n<li>5+ years as Software Developer with proven project track record. </li>\n<li> Strong knowledge of PHP 8, Laravel 9+, MySQL, React.js 18.2 (or any other frontend framework). </li>\n<li> Experience with HTML/CSS/JS, RESTful APIs, Git. </li>\n<li> Docker/Kubernetes, AWS (or similar cloud). </li>\n<li> Solid database design and optimization skills. </li>\n<li> Strong problem-solving, communication, and ability to work independently. </li>\n<li> Experience with PHPUnit or similar testing frameworks. </li>\n<li> Good understanding of web app security. </li>\n<li> Fluency in English (written &amp; spoken). </li>\n<li>Strong ownership mentality \u2014 you unblock yourself and move work forward</li>\n<li>A bias toward shipping and learning over waiting for perfect answers</li>\n<li>Experience writing production code in Laravel and React</li>\n<li>Comfort moving across the stack rather than staying siloed</li>\n<li>Proactive, collaborative, and clear communicator</li>\n<li>Willingness to document your work and improve processes</li>\n</ul></ul><h3>Nice to have:</h3><ul><ul>\n<li>WebRTC, FFMPEG, HLS, SRT, RTMP, DRM. </li>\n<li>Node.js/Express, GitHub Actions. </li>\n<li>NoSQL (MongoDB, Redis).</li>\n<li>Experience in a multi-service/microservices-style architecture</li>\n<li>Familiarity with AWS services such as ECS/ECR, RDS, S3, CloudFront, Redis, Amazon MQ, and Lambda</li>\n<li>Experience with Infrastructure as Code (especially CloudFormation-style templates and environment parameterization)</li>\n<li>Experience improving GitHub Actions workflows and CI/CD pipelines</li>\n<li>Familiarity with automated testing and quality tooling (Pest/PHPUnit, Vitest, Playwright, ESLint/Prettier, Pint, Psalm)</li>\n</ul></ul><h3>Personal qualities:</h3><ul><ul>\n<li> Self-driven, motivated, reliable in a fast-paced environment.</li>\n<li>Passionate about something - including a hobby outside of work (unless coding is also your hobby - we LOVE that)</li>\n</ul></ul><h3><strong>Responsibilities:</strong></h3><ul>\n<li> Develop and maintain server-side applications (PHP 8, Laravel 10, MySQL). </li>\n<li> Build and optimize APIs, ensure performance, scalability, and security. </li>\n<li> Implement front-end features with React.js (18.2). </li>\n<li> Work with CI/CD pipelines, automated testing, and code reviews. </li>\n<li> Collaborate with cross-functional teams, mentor juniors. </li>\n<li> Manage integrations between systems and cloud services (AWS). </li>\n<li> Maintain documentation, database schemas, and ensure security best practices.</li>\n</ul><h3>What success looks like:</h3><ul>\n<li>Features in Laravel and React are delivered reliably and efficiently</li>\n<li>The codebase and engineering workflows improve over time thanks to your contributions</li>\n<li>The team becomes more autonomous and productive</li>\n<li>Stakeholders trust the team\u2019s delivery and communication</li>\n</ul><h3>Benefits</h3><ul>\n<li>\n<strong>Paid Adventure Time</strong> \u2013 Take an all-expenses-paid remote working trip for 3 weeks to a destination of your choice with one of our remote work-trip partners. On top of that, you\u2019ll have \u201cMe-Days\u201d \u2013 flexible personal days you can take whenever you need a reset.</li>\n<li>\n<strong>Fast Growth, Big Upside</strong> \u2013 We\u2019re a small, ambitious team. That means more ownership, faster learning, and a real chance to shape the future of our company (and your career).</li>\n<li>\n<strong>Unlimited Learning</strong> \u2013 You\u2019ll get full access to every course and program on our NewRich platform. We invest in your growth because your growth fuels ours.</li>\n<li>\n<strong>Home Office Stipend </strong>\u2013 Your setup matters. We\u2019ll support you with a budget to create your ideal workspace and provide you with a new MacBook to power your productivity.</li>\n<li>\n<strong>Annual Retreat</strong> \u2013 Work remote, but meet the team IRL. Every year we gather in amazing locations \u2013 next stop: Colombia.</li>\n</ul><h3>Excited about this role?</h3><p>Explore more at </p><h3>We\u2019d love to hear from you!</h3><p>Please note: Only candidates who reside within the country of the advertised role will be considered.</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+            "pubDate": 1794848906,
+            "expiryDate": 1800032906,
+            "applicationLink": "https://himalayas.app/companies/newrich-network/jobs/senior-full-stack-developer-php-laravel-9622102217?utm_source=api",
+            "guid": "https://himalayas.app/companies/newrich-network/jobs/senior-full-stack-developer-php-laravel-9622102217"
+        }
+    ]
+}
