@@ -4,7 +4,7 @@ import re
 from datetime import timedelta, datetime
 
 from job_hunter.config import SearchConfig
-from job_hunter.models.job import Job, RemoteStatus
+from job_hunter.models.job import Job, JobSource, RemoteStatus
 
 
 def _find_word(text: str, words: list[str]) -> str | None:
@@ -32,6 +32,13 @@ def filter_job(job: Job, config: SearchConfig, now: datetime) -> str | None:
 
     if job.remote_status == RemoteStatus.REMOTE and not config.remote_ok:
         return "remote not wanted"
+
+    if (
+        job.source == JobSource.HIMALAYAS
+        and location
+        and not _find_word(location, ["united states"])
+    ):
+        return "not open to the US"
 
     if (
         job.remote_status == RemoteStatus.HYBRID

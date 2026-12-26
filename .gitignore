@@ -40,3 +40,4 @@ override.tf.json
 .idea/
 .vscode/
 config/search.yaml
+config/profile.md
