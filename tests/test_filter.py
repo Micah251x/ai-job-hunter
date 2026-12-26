@@ -105,3 +105,16 @@ def test_keeps_good_job(config):
 
     assert result is None
 
+
+@pytest.mark.parametrize(
+    "location, expected",
+    [
+        ("Poland", "not open to the US"),
+        ("Canada; United States", None),
+        (None, None),
+    ],
+)
+def test_himalayas_country(config, location, expected):
+    job = make_job(source=JobSource.HIMALAYAS, location_raw=location)
+
+    assert filter_job(job, config, NOW) == expected
